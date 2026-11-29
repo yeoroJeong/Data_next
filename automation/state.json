@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-11-29T16:31:28+09:00",
+  "lastRunAt": "2026-11-30T02:54:12+09:00",
   "companies": {
     "삼성전자": {
       "discovered": 17,
@@ -398,16 +398,16 @@
       "rejected": {}
     },
     "NAVER": {
-      "discovered": 49,
+      "discovered": 42,
       "verified": 4,
       "sources": {
-        "official_api": 40,
+        "official_api": 33,
         "official_page": 9
       },
       "errors": [],
       "rejected": {
-        "not_data_track": 31,
-        "eligibility_unconfirmed": 2,
+        "not_data_track": 25,
+        "eligibility_unconfirmed": 1,
         "career_only": 3,
         "not_job_posting": 2
       }
@@ -487,10 +487,10 @@
       "rejected": {}
     },
     "당근": {
-      "discovered": 33,
+      "discovered": 31,
       "verified": 0,
       "sources": {
-        "official_page": 33
+        "official_page": 31
       },
       "errors": [],
       "rejected": {}
@@ -614,23 +614,26 @@
       "rejected": {}
     },
     "하나은행": {
-      "discovered": 0,
+      "discovered": 2,
       "verified": 0,
-      "sources": {},
+      "sources": {
+        "bing": 2
+      },
       "errors": [],
       "rejected": {}
     },
     "우리은행": {
-      "discovered": 480,
-      "verified": 4,
+      "discovered": 198,
+      "verified": 5,
       "sources": {
-        "official_page": 480
+        "official_page": 198
       },
       "errors": [],
       "rejected": {
-        "not_job_posting": 5,
-        "eligibility_unconfirmed": 24,
-        "career_only": 2
+        "not_job_posting": 4,
+        "eligibility_unconfirmed": 8,
+        "excluded_role": 1,
+        "career_only": 1
       }
     },
     "NH농협은행": {
@@ -711,11 +714,15 @@
       }
     },
     "POSCO DX": {
-      "discovered": 0,
+      "discovered": 2,
       "verified": 0,
-      "sources": {},
+      "sources": {
+        "bing": 2
+      },
       "errors": [],
-      "rejected": {}
+      "rejected": {
+        "not_job_posting": 1
+      }
     },
     "포스코": {
       "discovered": 0,
@@ -816,9 +823,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "NH농협손해보험": {
@@ -934,12 +939,12 @@
       "rejected": {}
     },
     "하나카드": {
-      "discovered": 1,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "official_page": 1
-      },
-      "errors": [],
+      "sources": {},
+      "errors": [
+        "official_page:ConnectTimeout"
+      ],
       "rejected": {}
     }
   },
@@ -947,6 +952,6 @@
     "published": 98,
     "automatic": 97,
     "curated": 1,
-    "review": 344
+    "review": 322
   }
 }
