@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-11-29T02:35:01+09:00",
+  "lastRunAt": "2026-11-29T16:31:28+09:00",
   "companies": {
     "삼성전자": {
       "discovered": 17,
@@ -309,45 +309,35 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:HTTPError"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한화시스템": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:HTTPError"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한화에어로스페이스": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:HTTPError"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한화손해보험": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:HTTPError"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한화비전": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:HTTPError"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "롯데이노베이트": {
@@ -613,9 +603,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "신한은행": {
@@ -633,16 +621,16 @@
       "rejected": {}
     },
     "우리은행": {
-      "discovered": 479,
+      "discovered": 480,
       "verified": 4,
       "sources": {
-        "official_page": 479
+        "official_page": 480
       },
       "errors": [],
       "rejected": {
         "not_job_posting": 5,
-        "eligibility_unconfirmed": 20,
-        "career_only": 1
+        "eligibility_unconfirmed": 24,
+        "career_only": 2
       }
     },
     "NH농협은행": {
@@ -723,15 +711,11 @@
       }
     },
     "POSCO DX": {
-      "discovered": 2,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "bing": 2
-      },
+      "sources": {},
       "errors": [],
-      "rejected": {
-        "eligibility_unconfirmed": 1
-      }
+      "rejected": {}
     },
     "포스코": {
       "discovered": 0,
@@ -744,9 +728,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:HTTPError"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "두산디지털이노베이션": {
@@ -850,18 +832,14 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:HTTPError"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한화자산운용": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:HTTPError"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한국투자공사": {
@@ -966,9 +944,9 @@
     }
   },
   "summary": {
-    "published": 97,
-    "automatic": 96,
+    "published": 98,
+    "automatic": 97,
     "curated": 1,
-    "review": 340
+    "review": 344
   }
 }
