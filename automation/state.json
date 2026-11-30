@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-11-30T02:54:12+09:00",
+  "lastRunAt": "2026-11-30T17:28:16+09:00",
   "companies": {
     "삼성전자": {
       "discovered": 17,
@@ -37,15 +37,13 @@
       }
     },
     "삼성SDI": {
-      "discovered": 18,
+      "discovered": 17,
       "verified": 0,
       "sources": {
-        "official_api": 1,
         "official_page": 17
       },
       "errors": [],
       "rejected": {
-        "not_data_track": 1,
         "not_job_posting": 1
       }
     },
@@ -398,44 +396,45 @@
       "rejected": {}
     },
     "NAVER": {
-      "discovered": 42,
+      "discovered": 44,
       "verified": 4,
       "sources": {
-        "official_api": 33,
+        "official_api": 35,
         "official_page": 9
       },
       "errors": [],
       "rejected": {
-        "not_data_track": 25,
+        "not_data_track": 27,
         "eligibility_unconfirmed": 1,
         "career_only": 3,
         "not_job_posting": 2
       }
     },
     "NAVER Cloud": {
-      "discovered": 10,
+      "discovered": 11,
       "verified": 0,
       "sources": {
-        "official_api": 1,
+        "official_api": 2,
         "official_page": 9
       },
       "errors": [],
       "rejected": {
         "eligibility_unconfirmed": 1,
+        "career_only": 1,
         "not_job_posting": 2
       }
     },
     "카카오": {
-      "discovered": 30,
+      "discovered": 28,
       "verified": 1,
       "sources": {
-        "official_api": 30
+        "official_api": 28
       },
       "errors": [],
       "rejected": {
-        "career_only": 6,
+        "career_only": 5,
         "advanced_degree_required": 4,
-        "not_data_track": 19
+        "not_data_track": 18
       }
     },
     "카카오모빌리티": {
@@ -469,14 +468,15 @@
       "rejected": {}
     },
     "쿠팡": {
-      "discovered": 24,
-      "verified": 0,
+      "discovered": 30,
+      "verified": 3,
       "sources": {
-        "official_page": 24
+        "official_page": 30
       },
       "errors": [],
       "rejected": {
-        "eligibility_unconfirmed": 9
+        "eligibility_unconfirmed": 6,
+        "career_only": 6
       }
     },
     "우아한형제들": {
@@ -487,20 +487,22 @@
       "rejected": {}
     },
     "당근": {
-      "discovered": 31,
+      "discovered": 32,
       "verified": 0,
       "sources": {
-        "official_page": 31
+        "official_page": 31,
+        "bing": 1
       },
       "errors": [],
       "rejected": {}
     },
     "토스": {
-      "discovered": 12,
+      "discovered": 16,
       "verified": 0,
       "sources": {
         "official_page": 5,
-        "sitemap": 7
+        "sitemap": 7,
+        "bing": 4
       },
       "errors": [],
       "rejected": {
@@ -526,13 +528,17 @@
       "rejected": {}
     },
     "쏘카": {
-      "discovered": 0,
+      "discovered": 8,
       "verified": 0,
-      "sources": {},
+      "sources": {
+        "bing": 8
+      },
       "errors": [
         "official_page:HTTPError"
       ],
-      "rejected": {}
+      "rejected": {
+        "not_job_posting": 1
+      }
     },
     "컬리": {
       "discovered": 0,
@@ -631,8 +637,7 @@
       "errors": [],
       "rejected": {
         "not_job_posting": 4,
-        "eligibility_unconfirmed": 8,
-        "excluded_role": 1,
+        "eligibility_unconfirmed": 9,
         "career_only": 1
       }
     },
@@ -714,15 +719,13 @@
       }
     },
     "POSCO DX": {
-      "discovered": 2,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "bing": 2
-      },
-      "errors": [],
-      "rejected": {
-        "not_job_posting": 1
-      }
+      "sources": {},
+      "errors": [
+        "official_page:ConnectionError"
+      ],
+      "rejected": {}
     },
     "포스코": {
       "discovered": 0,
@@ -949,9 +952,9 @@
     }
   },
   "summary": {
-    "published": 98,
-    "automatic": 97,
+    "published": 102,
+    "automatic": 101,
     "curated": 1,
-    "review": 322
+    "review": 327
   }
 }
