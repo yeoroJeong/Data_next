@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-01T07:38:48+09:00",
+  "lastRunAt": "2026-12-02T01:09:19+09:00",
   "companies": {
     "삼성전자": {
       "discovered": 17,
@@ -243,10 +243,10 @@
       }
     },
     "현대오토에버": {
-      "discovered": 15,
+      "discovered": 16,
       "verified": 0,
       "sources": {
-        "official_page": 12,
+        "official_page": 13,
         "sitemap": 3
       },
       "errors": [],
@@ -256,14 +256,16 @@
       }
     },
     "현대모비스": {
-      "discovered": 7,
-      "verified": 0,
+      "discovered": 21,
+      "verified": 9,
       "sources": {
-        "official_page": 7
+        "official_page": 21
       },
       "errors": [],
       "rejected": {
-        "not_job_posting": 1
+        "not_job_posting": 1,
+        "career_only": 1,
+        "eligibility_unconfirmed": 2
       }
     },
     "현대로템": {
@@ -272,9 +274,7 @@
       "sources": {
         "sitemap": 25
       },
-      "errors": [
-        "official_page:ConnectionError"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "현대글로비스": {
@@ -340,37 +340,37 @@
       "rejected": {}
     },
     "롯데이노베이트": {
-      "discovered": 20,
-      "verified": 0,
+      "discovered": 33,
+      "verified": 1,
       "sources": {
-        "official_page": 20
+        "official_page": 33
       },
       "errors": [],
       "rejected": {}
     },
     "롯데쇼핑": {
-      "discovered": 20,
-      "verified": 0,
+      "discovered": 33,
+      "verified": 1,
       "sources": {
-        "official_page": 20
+        "official_page": 33
       },
       "errors": [],
       "rejected": {}
     },
     "롯데카드": {
-      "discovered": 20,
-      "verified": 0,
+      "discovered": 33,
+      "verified": 1,
       "sources": {
-        "official_page": 20
+        "official_page": 33
       },
       "errors": [],
       "rejected": {}
     },
     "롯데e커머스": {
-      "discovered": 20,
-      "verified": 0,
+      "discovered": 33,
+      "verified": 1,
       "sources": {
-        "official_page": 20
+        "official_page": 33
       },
       "errors": [],
       "rejected": {}
@@ -397,16 +397,16 @@
       "rejected": {}
     },
     "NAVER": {
-      "discovered": 43,
+      "discovered": 42,
       "verified": 4,
       "sources": {
-        "official_api": 34,
+        "official_api": 33,
         "official_page": 9
       },
       "errors": [],
       "rejected": {
         "not_data_track": 25,
-        "eligibility_unconfirmed": 2,
+        "eligibility_unconfirmed": 1,
         "career_only": 3,
         "not_job_posting": 2
       }
@@ -426,16 +426,16 @@
       }
     },
     "카카오": {
-      "discovered": 28,
-      "verified": 1,
+      "discovered": 30,
+      "verified": 2,
       "sources": {
-        "official_api": 28
+        "official_api": 30
       },
       "errors": [],
       "rejected": {
         "career_only": 5,
         "advanced_degree_required": 4,
-        "not_data_track": 18
+        "not_data_track": 19
       }
     },
     "카카오모빌리티": {
@@ -469,14 +469,15 @@
       "rejected": {}
     },
     "쿠팡": {
-      "discovered": 21,
+      "discovered": 36,
       "verified": 0,
       "sources": {
-        "official_page": 21
+        "official_page": 36
       },
       "errors": [],
       "rejected": {
-        "career_only": 3
+        "eligibility_unconfirmed": 6,
+        "career_only": 6
       }
     },
     "우아한형제들": {
@@ -526,17 +527,13 @@
       "rejected": {}
     },
     "쏘카": {
-      "discovered": 8,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "bing": 8
-      },
+      "sources": {},
       "errors": [
         "official_page:HTTPError"
       ],
-      "rejected": {
-        "not_job_posting": 1
-      }
+      "rejected": {}
     },
     "컬리": {
       "discovered": 0,
@@ -575,11 +572,10 @@
       "rejected": {}
     },
     "크래프톤": {
-      "discovered": 79,
+      "discovered": 75,
       "verified": 1,
       "sources": {
-        "official_page": 75,
-        "bing": 4
+        "official_page": 75
       },
       "errors": [],
       "rejected": {
@@ -626,16 +622,16 @@
       "rejected": {}
     },
     "우리은행": {
-      "discovered": 196,
+      "discovered": 193,
       "verified": 3,
       "sources": {
-        "official_page": 196
+        "official_page": 193
       },
       "errors": [],
       "rejected": {
         "not_job_posting": 4,
         "eligibility_unconfirmed": 7,
-        "career_only": 1
+        "career_only": 2
       }
     },
     "NH농협은행": {
@@ -825,9 +821,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "NH농협손해보험": {
@@ -934,28 +928,28 @@
       "rejected": {}
     },
     "롯데그룹": {
-      "discovered": 20,
-      "verified": 0,
+      "discovered": 33,
+      "verified": 1,
       "sources": {
-        "official_page": 20
+        "official_page": 33
       },
       "errors": [],
       "rejected": {}
     },
     "하나카드": {
-      "discovered": 1,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "official_page": 1
-      },
-      "errors": [],
+      "sources": {},
+      "errors": [
+        "official_page:ConnectTimeout"
+      ],
       "rejected": {}
     }
   },
   "summary": {
-    "published": 102,
-    "automatic": 101,
+    "published": 113,
+    "automatic": 112,
     "curated": 1,
-    "review": 315
+    "review": 325
   }
 }
