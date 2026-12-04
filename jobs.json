@@ -1,92 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T10:07:44+09:00",
+  "updatedAt": "2026-12-05T03:01:30+09:00",
   "jobs": [
-    {
-      "id": "c959f55b601020c6",
-      "company": "우리은행",
-      "title": "한국수자원공사 한국수자원공사 2026년 하반기 AI체험형 인턴 채용공고",
-      "kind": "신입 · 인턴",
-      "place": "원문 확인",
-      "deadline": "2026-12-04T14:00:00+09:00",
-      "deadlineLabel": "12.04 14:00",
-      "track": "SW / 백엔드",
-      "note": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
-      "check": "신입·인턴 지원 조건을 확인했습니다. 상세 자격과 근무지는 원문에서 다시 확인하세요.",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611190003008",
-      "source": "우리은행 공식 채용",
-      "initial": "우리",
-      "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
-    },
-    {
-      "id": "64a269540ceca89d",
-      "company": "우리은행",
-      "title": "한국수자원공사 한국수자원공사 2026년 하반기 AI체험형 인턴 채용공고",
-      "kind": "신입 · 인턴",
-      "place": "원문 확인",
-      "deadline": "2026-12-04T14:00:00+09:00",
-      "deadlineLabel": "12.04 14:00",
-      "track": "SW / 백엔드",
-      "note": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
-      "check": "신입·인턴 지원 조건을 확인했습니다. 상세 자격과 근무지는 원문에서 다시 확인하세요.",
-      "url": "https://job.incruit.com/entry/jobpost.asp?job=2611190003008",
-      "source": "우리은행 공식 채용",
-      "initial": "우리",
-      "color": "blue",
-      "verifiedAt": "2026-11-22T15:53+09:00"
-    },
-    {
-      "id": "7f91d6fcb2463f5c",
-      "company": "우리은행",
-      "title": "한솔섬유(주) 한솔섬유(주) 본사 사업부(원단개발 및 소싱) 신입(인턴) 또...",
-      "kind": "신입 · 인턴",
-      "place": "원문 확인",
-      "deadline": "2026-12-04T23:59:00+09:00",
-      "deadlineLabel": "12.04 23:59",
-      "track": "SW / 백엔드",
-      "note": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
-      "check": "신입·인턴 지원 조건을 확인했습니다. 상세 자격과 근무지는 원문에서 다시 확인하세요.",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611040002005",
-      "source": "우리은행 공식 채용",
-      "initial": "우리",
-      "color": "blue",
-      "verifiedAt": "2026-11-19T16:29+09:00"
-    },
-    {
-      "id": "ab145df426ff92ca",
-      "company": "우리은행",
-      "title": "고객관리팀 채용(미술 작품 추천 및 운영/신입-2년 미만 경력)",
-      "kind": "신입 · 정규직",
-      "place": "원문 확인",
-      "deadline": "2026-12-04T23:59:00+09:00",
-      "deadlineLabel": "12.04 23:59",
-      "track": "SW / 백엔드",
-      "note": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
-      "check": "신입·인턴 지원 조건을 확인했습니다. 상세 자격과 근무지는 원문에서 다시 확인하세요.",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611040003350",
-      "source": "우리은행 공식 채용",
-      "initial": "우리",
-      "color": "blue",
-      "verifiedAt": "2026-12-03T06:36+09:00"
-    },
-    {
-      "id": "e52cbcd067846eca",
-      "company": "우리은행",
-      "title": "카카오뱅크 AI 프로덕트 디자이너 (채용연계형 인턴)",
-      "kind": "신입 · 채용연계형 인턴",
-      "place": "원문 확인",
-      "deadline": "2026-12-04T23:59:00+09:00",
-      "deadlineLabel": "12.04 23:59",
-      "track": "SW / 백엔드",
-      "note": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
-      "check": "신입·인턴 지원 조건을 확인했습니다. 상세 자격과 근무지는 원문에서 다시 확인하세요.",
-      "url": "https://job.incruit.com/entry/jobpost.asp?job=2611200001757",
-      "source": "우리은행 공식 채용",
-      "initial": "우리",
-      "color": "blue",
-      "verifiedAt": "2026-12-02T01:09+09:00"
-    },
     {
       "id": "07523bd6a09b1288",
       "company": "NAVER",
@@ -102,7 +17,7 @@
       "source": "NAVER 공식 채용",
       "initial": "NA",
       "color": "orange",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "905363cb7adbb2b8",
@@ -136,7 +51,7 @@
       "source": "NAVER 공식 채용",
       "initial": "NA",
       "color": "orange",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "216c945aa759be41",
@@ -153,7 +68,24 @@
       "source": "NAVER 공식 채용",
       "initial": "NA",
       "color": "orange",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
+    },
+    {
+      "id": "61450a3074f9a213",
+      "company": "우리은행",
+      "title": "코너스톤인프라자문(주) 자금관리, 에너지 신입/경력 채용",
+      "kind": "신입 · 정규직",
+      "place": "원문 확인",
+      "deadline": "2026-12-09T23:59:00+09:00",
+      "deadlineLabel": "12.09 23:59",
+      "track": "SW / 백엔드",
+      "note": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
+      "check": "신입·인턴 지원 조건을 확인했습니다. 상세 자격과 근무지는 원문에서 다시 확인하세요.",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612030004295",
+      "source": "우리은행 공식 채용",
+      "initial": "우리",
+      "color": "blue",
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "3c54954ddff22d7b",
@@ -170,7 +102,7 @@
       "source": "NAVER 공식 채용",
       "initial": "NA",
       "color": "orange",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "1cfb32b68c6f6e6f",
@@ -187,12 +119,12 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "4808a519465fafa2",
       "company": "롯데이노베이트",
-      "title": "롯데이노베이트 2026년 12월 롯데이노베이트 신입사원 채용 일반전형 2026.12.01 ~ 2026.12.14 D-10",
+      "title": "롯데이노베이트 2026년 12월 롯데이노베이트 신입사원 채용 일반전형 2026.12.01 ~ 2026.12.14 D-9",
       "kind": "신입 · 정규직",
       "place": "원문 확인",
       "deadline": "2026-12-14T23:59:00+09:00",
@@ -204,7 +136,7 @@
       "source": "롯데이노베이트 공식 채용",
       "initial": "롯데",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "c277e4d5b17519f3",
@@ -221,7 +153,7 @@
       "source": "현대모비스 공식 채용",
       "initial": "현대",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "ff9eb063b555ae3f",
@@ -238,7 +170,7 @@
       "source": "현대모비스 공식 채용",
       "initial": "현대",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "b9c8007aa7cf7927",
@@ -255,7 +187,7 @@
       "source": "현대모비스 공식 채용",
       "initial": "현대",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "112787960af7be16",
@@ -272,7 +204,7 @@
       "source": "현대모비스 공식 채용",
       "initial": "현대",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "12933092a6fe7fc2",
@@ -289,7 +221,7 @@
       "source": "현대모비스 공식 채용",
       "initial": "현대",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "18d9924230c0b6d7",
@@ -306,7 +238,7 @@
       "source": "현대모비스 공식 채용",
       "initial": "현대",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "32be7eedb4516ec9",
@@ -323,7 +255,7 @@
       "source": "현대모비스 공식 채용",
       "initial": "현대",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "3ad99cdecf5f523b",
@@ -340,7 +272,7 @@
       "source": "현대모비스 공식 채용",
       "initial": "현대",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "8d0f791a5d51c2ee",
@@ -357,7 +289,7 @@
       "source": "현대모비스 공식 채용",
       "initial": "현대",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "359424749721eb69",
@@ -391,7 +323,24 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
+    },
+    {
+      "id": "2fc2756d8ef5d07d",
+      "company": "우리은행",
+      "title": "zeta Product Engineer 인턴",
+      "kind": "신입 · 인턴",
+      "place": "원문 확인",
+      "deadline": "2027-01-02T23:59:00+09:00",
+      "deadlineLabel": "01.02 23:59",
+      "track": "SW / 백엔드",
+      "note": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
+      "check": "신입·인턴 지원 조건을 확인했습니다. 상세 자격과 근무지는 원문에서 다시 확인하세요.",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612030001076",
+      "source": "우리은행 공식 채용",
+      "initial": "우리",
+      "color": "blue",
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "fc93c1591da1b5a2",
@@ -425,7 +374,7 @@
       "source": "카카오페이 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "ac239e4bbec74485",
@@ -442,7 +391,7 @@
       "source": "카카오페이 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "c720d7351093eca9",
@@ -459,7 +408,7 @@
       "source": "카카오페이 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "15af525206778277",
@@ -476,7 +425,7 @@
       "source": "카카오페이 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "9e18838c21fe1de5",
@@ -493,7 +442,7 @@
       "source": "카카오페이 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "e3d871299e9e192c",
@@ -940,7 +889,7 @@
       "source": "크래프톤 공식 채용",
       "initial": "크래",
       "color": "orange",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "b9fff7b28f30ab6b",
@@ -1059,7 +1008,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "06e1e2431719059c",
@@ -1076,7 +1025,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "064fd84ec87d922a",
@@ -1110,7 +1059,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "8d79c0a2ed763082",
@@ -1161,7 +1110,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "6518b9dbb5d80019",
@@ -1195,7 +1144,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "918cd09b1d9cc638",
@@ -1297,7 +1246,7 @@
       "source": "APR 공식 채용",
       "initial": "AP",
       "color": "green",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "298ebbb2cd881181",
@@ -1314,7 +1263,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "b56c74d5c538c509",
@@ -1382,7 +1331,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "d71eca550e2b911f",
@@ -1399,7 +1348,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "a8e712b6add82ff3",
@@ -1467,7 +1416,7 @@
       "source": "쿠팡 공식 채용",
       "initial": "쿠팡",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "9003e39c91860b5c",
@@ -1484,7 +1433,7 @@
       "source": "쿠팡 공식 채용",
       "initial": "쿠팡",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "4d32fa91ebc8ee2b",
@@ -1501,7 +1450,7 @@
       "source": "쿠팡 공식 채용",
       "initial": "쿠팡",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "d94e30e9641aefe1",
@@ -1518,7 +1467,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "27ea38cb258e5e38",
@@ -1535,7 +1484,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "3c9f1833e8db6d8d",
@@ -1586,13 +1535,13 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "74fee3ecf8c94942",
       "company": "우리은행",
-      "title": "채용정보 서브메뉴 추천 채용정보 쿠팡풀필먼트서비스 유한회사(Coupang Fulfillment Services Ltd.) [쿠팡CFS] 2026 현장관리자 정규직 대규모 채용 (~12/10) 올인원패스 [신입],[경",
-      "kind": "신입 · 정규직",
+      "title": "채용정보 서브메뉴 추천 채용정보 (주)비트컴퓨터 AI MSP 베스핀글로벌의 멀티클라우드 엔지니어 인턴.. (~12/13) 하나손해보험(주) 2027년 신입사원 채용(채용연계형 인턴) (~12/13) (주)삼성생명금융",
+      "kind": "신입 · 채용연계형 인턴",
       "place": "원문 확인",
       "deadline": null,
       "deadlineLabel": "원문 확인",
@@ -1603,7 +1552,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-11-17T16:57+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "e184a33a49134186",
@@ -1620,7 +1569,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "a0e2b8b379eaeac7",
@@ -1637,7 +1586,7 @@
       "source": "SIMPAC그룹 공식 채용",
       "initial": "SI",
       "color": "green",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "118bdbb48d53b4ae",
@@ -1654,7 +1603,7 @@
       "source": "SIMPAC그룹 공식 채용",
       "initial": "SI",
       "color": "green",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "c197284bbf85ebbe",
@@ -1671,7 +1620,7 @@
       "source": "SIMPAC그룹 공식 채용",
       "initial": "SI",
       "color": "green",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "91a272f91ce88865",
@@ -1688,7 +1637,7 @@
       "source": "SIMPAC그룹 공식 채용",
       "initial": "SI",
       "color": "green",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "0c53d624815c32fa",
@@ -1705,7 +1654,7 @@
       "source": "SIMPAC그룹 공식 채용",
       "initial": "SI",
       "color": "green",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "b51d0f12433eafd5",
@@ -1722,7 +1671,7 @@
       "source": "SIMPAC그룹 공식 채용",
       "initial": "SI",
       "color": "green",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "711c5ec75be2ee02",
@@ -1739,7 +1688,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "b0e883b55bd891f7",
@@ -1756,7 +1705,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "c58ba4c654d70094",
@@ -1790,7 +1739,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "41ff6b0ed8713f54",
@@ -1824,7 +1773,7 @@
       "source": "카카오 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "41a47a2ba1450302",
@@ -1841,7 +1790,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "3d9d9b0d2b20002d",
@@ -1858,7 +1807,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "67a51e8caaa5ce28",
@@ -1875,7 +1824,7 @@
       "source": "쿠팡 공식 채용",
       "initial": "쿠팡",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "0dd24764a6b29188",
@@ -1892,7 +1841,7 @@
       "source": "쿠팡 공식 채용",
       "initial": "쿠팡",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "98df09d4c0b7ae4e",
@@ -1909,7 +1858,7 @@
       "source": "쿠팡 공식 채용",
       "initial": "쿠팡",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "07d583d244b5b702",
@@ -1926,7 +1875,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "4cf9d57b7a84d6c8",
@@ -1943,7 +1892,7 @@
       "source": "카카오 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-04T10:07+09:00"
+      "verifiedAt": "2026-12-05T03:01+09:00"
     },
     {
       "id": "e05519724dd5c7eb",
@@ -1961,6 +1910,57 @@
       "initial": "우리",
       "color": "blue",
       "verifiedAt": "2026-12-03T06:36+09:00"
+    },
+    {
+      "id": "06299451acf75959",
+      "company": "토스",
+      "title": "IDC Assistant (단기계약직) 인프라 · IDC 토스",
+      "kind": "신입 · 어시스턴트",
+      "place": "원문 확인",
+      "deadline": null,
+      "deadlineLabel": "원문 확인",
+      "track": "보안 / 인프라",
+      "note": "공식 채용 원문에서 보안 / 인프라 연관성이 확인된 공고입니다.",
+      "check": "신입·인턴 지원 조건을 확인했습니다. 상세 자격과 근무지는 원문에서 다시 확인하세요.",
+      "url": "https://toss.im/career/job-detail?job_id=7342236003&sub_position_id=7342236003&company=%ED%86%A0%EC%8A%A4&job_category=engineering",
+      "source": "토스 공식 채용",
+      "initial": "토스",
+      "color": "green",
+      "verifiedAt": "2026-12-05T03:01+09:00"
+    },
+    {
+      "id": "602b2acd3ccb4312",
+      "company": "토스",
+      "title": "QA Assistant 기능 테스트 · 서비스 모니터링 · 이슈 리포팅 뱅크",
+      "kind": "신입 · 어시스턴트",
+      "place": "원문 확인",
+      "deadline": null,
+      "deadlineLabel": "원문 확인",
+      "track": "QA / 테스트",
+      "note": "공식 채용 원문에서 QA / 테스트 연관성이 확인된 공고입니다.",
+      "check": "신입·인턴 지원 조건을 확인했습니다. 상세 자격과 근무지는 원문에서 다시 확인하세요.",
+      "url": "https://toss.im/career/job-detail?job_id=8216892003&sub_position_id=8216892003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC&job_category=engineering",
+      "source": "토스 공식 채용",
+      "initial": "토스",
+      "color": "green",
+      "verifiedAt": "2026-12-05T03:01+09:00"
+    },
+    {
+      "id": "295305c54bacf2c8",
+      "company": "토스",
+      "title": "Information Security Specialist Security · 정보보안 · 보안정책 · 신입 페이먼츠",
+      "kind": "신입 · 정규직",
+      "place": "원문 확인",
+      "deadline": null,
+      "deadlineLabel": "원문 확인",
+      "track": "클라우드 / 플랫폼",
+      "note": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
+      "check": "신입·인턴 지원 조건을 확인했습니다. 상세 자격과 근무지는 원문에서 다시 확인하세요.",
+      "url": "https://toss.im/career/job-detail?job_id=8047065003&sub_position_id=8047065003&company=%ED%86%A0%EC%8A%A4%ED%8E%98%EC%9D%B4%EB%A8%BC%EC%B8%A0&job_category=security",
+      "source": "토스 공식 채용",
+      "initial": "토스",
+      "color": "green",
+      "verifiedAt": "2026-12-05T03:01+09:00"
     }
   ]
 }
