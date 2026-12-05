@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-05T16:51:41+09:00",
+  "lastRunAt": "2026-12-06T03:02:00+09:00",
   "companies": {
     "삼성전자": {
       "discovered": 18,
@@ -430,24 +430,21 @@
       }
     },
     "카카오": {
-      "discovered": 29,
-      "verified": 2,
-      "sources": {
-        "official_api": 29
-      },
-      "errors": [],
-      "rejected": {
-        "career_only": 5,
-        "advanced_degree_required": 4,
-        "not_data_track": 18
-      }
+      "discovered": 0,
+      "verified": 0,
+      "sources": {},
+      "errors": [
+        "official_api:ConnectTimeout",
+        "official_page:ConnectTimeout"
+      ],
+      "rejected": {}
     },
     "카카오모빌리티": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
       "errors": [
-        "official_page:HTTPError"
+        "official_page:ConnectTimeout"
       ],
       "rejected": {}
     },
@@ -480,8 +477,8 @@
       },
       "errors": [],
       "rejected": {
-        "career_only": 9,
-        "eligibility_unconfirmed": 12
+        "career_only": 6,
+        "eligibility_unconfirmed": 9
       }
     },
     "우아한형제들": {
@@ -492,11 +489,10 @@
       "rejected": {}
     },
     "당근": {
-      "discovered": 32,
+      "discovered": 31,
       "verified": 0,
       "sources": {
-        "official_page": 31,
-        "bing": 1
+        "official_page": 31
       },
       "errors": [],
       "rejected": {}
@@ -618,9 +614,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ReadTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "하나은행": {
@@ -631,16 +625,15 @@
       "rejected": {}
     },
     "우리은행": {
-      "discovered": 184,
-      "verified": 6,
+      "discovered": 186,
+      "verified": 3,
       "sources": {
-        "official_page": 184
+        "official_page": 186
       },
       "errors": [],
       "rejected": {
         "not_job_posting": 4,
-        "eligibility_unconfirmed": 8,
-        "career_only": 2
+        "eligibility_unconfirmed": 9
       }
     },
     "NH농협은행": {
@@ -721,11 +714,9 @@
       }
     },
     "POSCO DX": {
-      "discovered": 2,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "bing": 2
-      },
+      "sources": {},
       "errors": [],
       "rejected": {}
     },
@@ -801,9 +792,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한국전력공사": {
@@ -944,12 +933,12 @@
       "rejected": {}
     },
     "하나카드": {
-      "discovered": 0,
+      "discovered": 1,
       "verified": 0,
-      "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "sources": {
+        "official_page": 1
+      },
+      "errors": [],
       "rejected": {}
     }
   },
@@ -957,6 +946,6 @@
     "published": 116,
     "automatic": 115,
     "curated": 1,
-    "review": 465
+    "review": 447
   }
 }
