@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-05T03:01:30+09:00",
+  "lastRunAt": "2026-12-05T16:51:41+09:00",
   "companies": {
     "삼성전자": {
       "discovered": 18,
@@ -473,15 +473,15 @@
       "rejected": {}
     },
     "쿠팡": {
-      "discovered": 36,
+      "discovered": 33,
       "verified": 0,
       "sources": {
-        "official_page": 36
+        "official_page": 33
       },
       "errors": [],
       "rejected": {
-        "eligibility_unconfirmed": 15,
-        "career_only": 6
+        "career_only": 9,
+        "eligibility_unconfirmed": 12
       }
     },
     "우아한형제들": {
@@ -492,10 +492,11 @@
       "rejected": {}
     },
     "당근": {
-      "discovered": 31,
+      "discovered": 32,
       "verified": 0,
       "sources": {
-        "official_page": 31
+        "official_page": 31,
+        "bing": 1
       },
       "errors": [],
       "rejected": {}
@@ -617,7 +618,9 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:ReadTimeout"
+      ],
       "rejected": {}
     },
     "하나은행": {
@@ -629,7 +632,7 @@
     },
     "우리은행": {
       "discovered": 184,
-      "verified": 7,
+      "verified": 6,
       "sources": {
         "official_page": 184
       },
@@ -718,9 +721,11 @@
       }
     },
     "POSCO DX": {
-      "discovered": 0,
+      "discovered": 2,
       "verified": 0,
-      "sources": {},
+      "sources": {
+        "bing": 2
+      },
       "errors": [],
       "rejected": {}
     },
@@ -776,7 +781,9 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:ConnectTimeout"
+      ],
       "rejected": {}
     },
     "한국장학재단": {
@@ -821,9 +828,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "NH농협손해보험": {
@@ -949,9 +954,9 @@
     }
   },
   "summary": {
-    "published": 115,
-    "automatic": 114,
+    "published": 116,
+    "automatic": 115,
     "curated": 1,
-    "review": 459
+    "review": 465
   }
 }
