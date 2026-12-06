@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-06T16:38:34+09:00",
+  "lastRunAt": "2026-12-07T02:55:25+09:00",
   "companies": {
     "삼성전자": {
       "discovered": 18,
@@ -402,17 +402,17 @@
       "rejected": {}
     },
     "NAVER": {
-      "discovered": 45,
-      "verified": 4,
+      "discovered": 34,
+      "verified": 1,
       "sources": {
-        "official_api": 37,
+        "official_api": 26,
         "official_page": 8
       },
       "errors": [],
       "rejected": {
-        "not_data_track": 29,
+        "not_data_track": 22,
         "eligibility_unconfirmed": 1,
-        "career_only": 3,
+        "career_only": 2,
         "not_job_posting": 2
       }
     },
@@ -473,15 +473,15 @@
       "rejected": {}
     },
     "쿠팡": {
-      "discovered": 33,
+      "discovered": 30,
       "verified": 0,
       "sources": {
-        "official_page": 33
+        "official_page": 30
       },
       "errors": [],
       "rejected": {
         "career_only": 6,
-        "eligibility_unconfirmed": 9
+        "eligibility_unconfirmed": 6
       }
     },
     "우아한형제들": {
@@ -492,10 +492,10 @@
       "rejected": {}
     },
     "당근": {
-      "discovered": 31,
+      "discovered": 28,
       "verified": 0,
       "sources": {
-        "official_page": 31
+        "official_page": 28
       },
       "errors": [],
       "rejected": {}
@@ -578,11 +578,10 @@
       "rejected": {}
     },
     "크래프톤": {
-      "discovered": 79,
+      "discovered": 75,
       "verified": 1,
       "sources": {
-        "official_page": 75,
-        "bing": 4
+        "official_page": 75
       },
       "errors": [],
       "rejected": {
@@ -608,9 +607,11 @@
       "rejected": {}
     },
     "KB국민은행": {
-      "discovered": 0,
+      "discovered": 1,
       "verified": 0,
-      "sources": {},
+      "sources": {
+        "bing": 1
+      },
       "errors": [],
       "rejected": {}
     },
@@ -629,15 +630,16 @@
       "rejected": {}
     },
     "우리은행": {
-      "discovered": 187,
-      "verified": 3,
+      "discovered": 181,
+      "verified": 5,
       "sources": {
-        "official_page": 187
+        "official_page": 181
       },
       "errors": [],
       "rejected": {
         "not_job_posting": 5,
-        "eligibility_unconfirmed": 5
+        "eligibility_unconfirmed": 8,
+        "career_only": 2
       }
     },
     "NH농협은행": {
@@ -680,11 +682,10 @@
       "rejected": {}
     },
     "신세계I&C": {
-      "discovered": 2,
+      "discovered": 1,
       "verified": 0,
       "sources": {
-        "official_page": 1,
-        "bing": 1
+        "official_page": 1
       },
       "errors": [],
       "rejected": {}
@@ -719,17 +720,11 @@
       }
     },
     "POSCO DX": {
-      "discovered": 3,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "bing": 3
-      },
-      "errors": [
-        "official_page:ConnectionError"
-      ],
-      "rejected": {
-        "eligibility_unconfirmed": 1
-      }
+      "sources": {},
+      "errors": [],
+      "rejected": {}
     },
     "포스코": {
       "discovered": 0,
@@ -783,9 +778,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한국장학재단": {
@@ -803,9 +796,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한국전력공사": {
@@ -882,10 +873,10 @@
       "rejected": {}
     },
     "SIMPAC그룹": {
-      "discovered": 9,
-      "verified": 6,
+      "discovered": 8,
+      "verified": 0,
       "sources": {
-        "official_page": 8,
+        "official_page": 7,
         "sitemap": 1
       },
       "errors": [],
@@ -946,19 +937,19 @@
       "rejected": {}
     },
     "하나카드": {
-      "discovered": 0,
+      "discovered": 1,
       "verified": 0,
-      "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "sources": {
+        "official_page": 1
+      },
+      "errors": [],
       "rejected": {}
     }
   },
   "summary": {
-    "published": 117,
-    "automatic": 116,
+    "published": 113,
+    "automatic": 112,
     "curated": 1,
-    "review": 455
+    "review": 451
   }
 }

@@ -1,11 +1,11 @@
 [
   {
-    "company": "우리은행",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611170003604",
-    "title": "(주)시큐브 웹 기반 UI 개발자 (신입/경력)",
-    "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
+    "company": "롯데이노베이트",
+    "url": "https://recruit.lotte.co.kr/apply/announcement/detail/22001982",
+    "title": "롯데이노베이트 2026년 12월 롯데이노베이트 신입사원 채용 일반전형 2026.12.01 ~ 2026.12.14 D-8",
+    "snippet": "통합 신입 공채입니다. AI·SW·데이터 세부 직무 포함 여부를 원문에서 확인하세요.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "우리은행",
@@ -13,39 +13,7 @@
     "title": "(주)비트컴퓨터 AI MSP 베스핀글로벌의 멀티클라우드 엔지니어 인턴.. (~12/13)",
     "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "우리은행",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612030004295",
-    "title": "코너스톤인프라자문(주) 자금관리, 에너지 신입/경력 채용",
-    "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
-    "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "롯데이노베이트",
-    "url": "https://recruit.lotte.co.kr/apply/announcement/detail/22001982",
-    "title": "롯데이노베이트 2026년 12월 롯데이노베이트 신입사원 채용 일반전형 2026.12.01 ~ 2026.12.14 D-8",
-    "snippet": "통합 신입 공채입니다. AI·SW·데이터 세부 직무 포함 여부를 원문에서 확인하세요.",
-    "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "우리은행",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612030000940",
-    "title": "(주)엔텍정보통신 서버관제 신입사원 채용(상암근무)",
-    "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
-    "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "우리은행",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611060001921",
-    "title": "한국장애인고용공단 판교디지털훈련센터 [채용연계] 2027년 SIAT 11기 훈련생 모집",
-    "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
-    "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "현대오토에버",
@@ -53,7 +21,15 @@
     "title": "[공통] 채용 브랜딩 – 콘텐츠 제작 및 SNS 채널 운영 (계약직) 공통/신사업/기타 경영기획/관리/지원 경력 무관 계약직 서울/경기",
     "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
     "reason": "existing_HTTPError",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "우리은행",
+    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612030004295",
+    "title": "코너스톤인프라자문(주) 자금관리, 에너지 신입/경력 채용",
+    "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
+    "reason": "existing_posting_not_found",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "카카오페이",
@@ -61,15 +37,7 @@
     "title": "인재 pool - 기술 경력 무관 정규직",
     "snippet": "공식 채용 원문에서 데이터 엔지니어링 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "크래프톤",
-    "url": "https://www.krafton.com/careers/recruit-detail/?var_page=1&job=5106&search_list_cnt=10",
-    "title": "[Infra Div.] IT Engineer (경력 무관 / 계약직)",
-    "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
-    "reason": "existing_insufficient_text",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "카카오페이",
@@ -77,23 +45,7 @@
     "title": "인재 pool - 디자인 경력 무관 정규직",
     "snippet": "공식 채용 원문에서 데이터 엔지니어링 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "크래프톤",
-    "url": "https://www.krafton.com/zh/careers/recruit-detail/?var_page=1&job=5106&search_list_cnt=10",
-    "title": "[Infra Div.] IT Engineer (경력 무관 / 계약직)",
-    "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
-    "reason": "existing_insufficient_text",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "크래프톤",
-    "url": "https://www.krafton.com/en/careers/recruit-detail/?var_page=1&job=5106&search_list_cnt=10",
-    "title": "[Infra Div.] IT Engineer (경력 무관 / 계약직)",
-    "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
-    "reason": "existing_insufficient_text",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "카카오페이",
@@ -101,7 +53,15 @@
     "title": "인재 pool - 비즈니스 경력 무관 정규직",
     "snippet": "공식 채용 원문에서 데이터 엔지니어링 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "우리은행",
+    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611060001921",
+    "title": "한국장애인고용공단 판교디지털훈련센터 [채용연계] 2027년 SIAT 11기 훈련생 모집",
+    "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
+    "reason": "existing_posting_not_found",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "카카오페이",
@@ -109,15 +69,15 @@
     "title": "인재 pool - 스탭 경력 무관 정규직",
     "snippet": "공식 채용 원문에서 데이터 엔지니어링 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
-    "company": "카카오페이",
-    "url": "https://kakaopay.career.greetinghr.com/ko/o/224180",
-    "title": "[계약직] 정보 협력 담당자 - 대외기관 정보 제공 지원 스탭 신입 계약직 카카오페이",
-    "snippet": "공식 채용 원문에서 데이터 엔지니어링 연관성이 확인된 공고입니다.",
-    "reason": "existing_HTTPError",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "company": "우리은행",
+    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612030000940",
+    "title": "(주)엔텍정보통신 서버관제 신입사원 채용(상암근무)",
+    "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
+    "reason": "existing_posting_not_found",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "카카오페이",
@@ -125,55 +85,31 @@
     "title": "인재 pool - 프로덕트 경력 무관 정규직",
     "snippet": "공식 채용 원문에서 데이터 엔지니어링 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "카카오페이",
-    "url": "https://kakaopay.career.greetinghr.com/ko/o/236734",
-    "title": "[어시스턴트] 2D/3D 그래픽 디자인 업무 지원 신입 인턴 카카오페이",
+    "url": "https://kakaopay.career.greetinghr.com/ko/o/224180",
+    "title": "[계약직] 정보 협력 담당자 - 대외기관 정보 제공 지원 스탭 신입 계약직 카카오페이",
     "snippet": "공식 채용 원문에서 데이터 엔지니어링 연관성이 확인된 공고입니다.",
     "reason": "existing_HTTPError",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "카카오페이",
-    "url": "https://kakaopay.career.greetinghr.com/ko/o/234437",
-    "title": "[어시스턴트] 대출 마케팅 업무 운영 지원 신입 인턴 카카오페이",
-    "snippet": "공식 채용 원문에서 데이터 엔지니어링 연관성이 확인된 공고입니다.",
-    "reason": "existing_HTTPError",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "카카오페이",
-    "url": "https://kakaopay.career.greetinghr.com/ko/o/236333",
-    "title": "[어시스턴트] 오프라인 결제 마케팅 업무 지원 신입 인턴 카카오페이",
-    "snippet": "공식 채용 원문에서 데이터 엔지니어링 연관성이 확인된 공고입니다.",
-    "reason": "existing_HTTPError",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "크래프톤",
-    "url": "https://www.krafton.com/zh/careers/recruit-detail/?var_page=1&job=5112&search_list_cnt=10",
-    "title": "[AI Research Div.] Data Program Manager (경력무관 / 인턴)",
+    "url": "https://www.krafton.com/careers/recruit-detail/?var_page=1&job=5106&search_list_cnt=10",
+    "title": "[Infra Div.] IT Engineer (경력 무관 / 계약직)",
     "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
     "reason": "existing_insufficient_text",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "크래프톤",
-    "url": "https://www.krafton.com/careers/recruit-detail/?var_page=1&job=5112&search_list_cnt=10",
-    "title": "[AI Research Div.] Data Program Manager (경력무관 / 인턴)",
+    "url": "https://www.krafton.com/en/careers/recruit-detail/?var_page=1&job=5106&search_list_cnt=10",
+    "title": "[Infra Div.] IT Engineer (경력 무관 / 계약직)",
     "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
     "reason": "existing_insufficient_text",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "크래프톤",
-    "url": "https://www.krafton.com/en/careers/recruit-detail/?var_page=1&job=5112&search_list_cnt=10",
-    "title": "[AI Research Div.] Data Program Manager (경력무관 / 인턴)",
-    "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
-    "reason": "existing_insufficient_text",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "카카오페이",
@@ -181,7 +117,55 @@
     "title": "데이터 엔지니어 - 데이터 플랫폼 기술 신입 정규직 카카오페이",
     "snippet": "공식 채용 원문에서 데이터 엔지니어링 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "카카오페이",
+    "url": "https://kakaopay.career.greetinghr.com/ko/o/236734",
+    "title": "[어시스턴트] 2D/3D 그래픽 디자인 업무 지원 신입 인턴 카카오페이",
+    "snippet": "공식 채용 원문에서 데이터 엔지니어링 연관성이 확인된 공고입니다.",
+    "reason": "existing_HTTPError",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "카카오페이",
+    "url": "https://kakaopay.career.greetinghr.com/ko/o/234437",
+    "title": "[어시스턴트] 대출 마케팅 업무 운영 지원 신입 인턴 카카오페이",
+    "snippet": "공식 채용 원문에서 데이터 엔지니어링 연관성이 확인된 공고입니다.",
+    "reason": "existing_HTTPError",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "크래프톤",
+    "url": "https://www.krafton.com/zh/careers/recruit-detail/?var_page=1&job=5106&search_list_cnt=10",
+    "title": "[Infra Div.] IT Engineer (경력 무관 / 계약직)",
+    "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
+    "reason": "existing_insufficient_text",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "크래프톤",
+    "url": "https://www.krafton.com/careers/recruit-detail/?var_page=1&job=5112&search_list_cnt=10",
+    "title": "[AI Research Div.] Data Program Manager (경력무관 / 인턴)",
+    "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
+    "reason": "existing_insufficient_text",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "크래프톤",
+    "url": "https://www.krafton.com/en/careers/recruit-detail/?var_page=1&job=5112&search_list_cnt=10",
+    "title": "[AI Research Div.] Data Program Manager (경력무관 / 인턴)",
+    "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
+    "reason": "existing_insufficient_text",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "크래프톤",
+    "url": "https://www.krafton.com/zh/careers/recruit-detail/?var_page=1&job=5112&search_list_cnt=10",
+    "title": "[AI Research Div.] Data Program Manager (경력무관 / 인턴)",
+    "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
+    "reason": "existing_insufficient_text",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "카카오페이",
@@ -189,15 +173,15 @@
     "title": "서버 개발자 - 데이터 플랫폼 기술 신입 정규직 카카오페이",
     "snippet": "공식 채용 원문에서 데이터 엔지니어링 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
-    "company": "크래프톤",
-    "url": "https://www.krafton.com/careers/recruit-detail/?var_page=1&job=5123&search_list_cnt=10",
-    "title": "[AI Research Div.] Research Scientist/Engineer - Autonomous Mobility (경력무관)",
-    "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
-    "reason": "existing_insufficient_text",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "company": "카카오페이",
+    "url": "https://kakaopay.career.greetinghr.com/ko/o/236333",
+    "title": "[어시스턴트] 오프라인 결제 마케팅 업무 지원 신입 인턴 카카오페이",
+    "snippet": "공식 채용 원문에서 데이터 엔지니어링 연관성이 확인된 공고입니다.",
+    "reason": "existing_HTTPError",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "크래프톤",
@@ -205,7 +189,7 @@
     "title": "[AI Research Div.] Research Scientist/Engineer - Autonomous Mobility (경력무관)",
     "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
     "reason": "existing_insufficient_text",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "크래프톤",
@@ -213,39 +197,15 @@
     "title": "[AI Research Div.] Research Scientist/Engineer - Autonomous Mobility (경력무관)",
     "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
     "reason": "existing_insufficient_text",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "크래프톤",
-    "url": "https://www.krafton.com/careers/recruit-detail/?var_page=1&job=5127&search_list_cnt=10",
-    "title": "[AI Research Div.] AI Operation Manager (2년 이상 / 인턴)",
+    "url": "https://www.krafton.com/careers/recruit-detail/?var_page=1&job=5123&search_list_cnt=10",
+    "title": "[AI Research Div.] Research Scientist/Engineer - Autonomous Mobility (경력무관)",
     "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
-    "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "크래프톤",
-    "url": "https://www.krafton.com/en/careers/recruit-detail/?var_page=1&job=5128&search_list_cnt=10",
-    "title": "[AI Research Div.] Research Scientist - Specialized Model (2년 이상 / 인턴)",
-    "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
-    "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "크래프톤",
-    "url": "https://www.krafton.com/en/careers/recruit-detail/?var_page=1&job=5127&search_list_cnt=10",
-    "title": "[AI Research Div.] AI Operation Manager (2년 이상 / 인턴)",
-    "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
-    "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "크래프톤",
-    "url": "https://www.krafton.com/zh/careers/recruit-detail/?var_page=1&job=5128&search_list_cnt=10",
-    "title": "[AI Research Div.] Research Scientist - Specialized Model (2년 이상 / 인턴)",
-    "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
-    "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "reason": "existing_insufficient_text",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "크래프톤",
@@ -253,39 +213,39 @@
     "title": "[AI Research Div.] Research Scientist - Specialized Model (2년 이상 / 인턴)",
     "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "쿠팡",
-    "url": "https://www.coupang.jobs/tw/jobs/8316768/쿠팡로지스틱스서비스-물류-데이터-분석-담당자-신입-가능/?gh_jid=8316768",
-    "title": "[쿠팡로지스틱스서비스] 물류 데이터 분석 담당자 (신입 가능)",
-    "snippet": "공식 채용 원문에서 보안 / 인프라 연관성이 확인된 공고입니다.",
-    "reason": "existing_HTTPError",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "쿠팡",
-    "url": "https://www.coupang.jobs/en/jobs/8316768/쿠팡로지스틱스서비스-물류-데이터-분석-담당자-신입-가능/?gh_jid=8316768",
-    "title": "[쿠팡로지스틱스서비스] 물류 데이터 분석 담당자 (신입 가능)",
-    "snippet": "공식 채용 원문에서 보안 / 인프라 연관성이 확인된 공고입니다.",
-    "reason": "existing_HTTPError",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "쿠팡",
-    "url": "https://www.coupang.jobs/kr/jobs/8316768/쿠팡로지스틱스서비스-물류-데이터-분석-담당자-신입-가능/?gh_jid=8316768",
-    "title": "[쿠팡로지스틱스서비스] 물류 데이터 분석 담당자 (신입 가능)",
-    "snippet": "공식 채용 원문에서 보안 / 인프라 연관성이 확인된 공고입니다.",
-    "reason": "existing_HTTPError",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "크래프톤",
-    "url": "https://www.krafton.com/zh/careers/recruit-detail/?var_page=1&job=5127&search_list_cnt=10",
+    "url": "https://www.krafton.com/en/careers/recruit-detail/?var_page=1&job=5127&search_list_cnt=10",
     "title": "[AI Research Div.] AI Operation Manager (2년 이상 / 인턴)",
     "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "크래프톤",
+    "url": "https://www.krafton.com/en/careers/recruit-detail/?var_page=1&job=5128&search_list_cnt=10",
+    "title": "[AI Research Div.] Research Scientist - Specialized Model (2년 이상 / 인턴)",
+    "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
+    "reason": "existing_posting_not_found",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "크래프톤",
+    "url": "https://www.krafton.com/zh/careers/recruit-detail/?var_page=1&job=5128&search_list_cnt=10",
+    "title": "[AI Research Div.] Research Scientist - Specialized Model (2년 이상 / 인턴)",
+    "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
+    "reason": "existing_posting_not_found",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "크래프톤",
+    "url": "https://www.krafton.com/careers/recruit-detail/?var_page=1&job=5127&search_list_cnt=10",
+    "title": "[AI Research Div.] AI Operation Manager (2년 이상 / 인턴)",
+    "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
+    "reason": "existing_posting_not_found",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "카카오",
@@ -293,23 +253,7 @@
     "title": "숏폼 서비스 영상 콘텐츠 제작 및 운영_어시스턴트",
     "snippet": "공식 채용 원문에서 비즈니스 분석 연관성이 확인된 공고입니다.",
     "reason": "existing_insufficient_text",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "NAVER",
-    "url": "https://recruit.navercorp.com/rcrt/list.do?srchClassCd=1000000#n",
-    "title": "[네이버랩스] Robot Manipulation Data Engineer 모집 부서 Tech 모집 분야 AI/ML 모집 경력 무관 근로 조건 정규 모집 기간 2026.10.22 ~ 2026.11.01",
-    "snippet": "공식 채용 원문에서 데이터 엔지니어링 연관성이 확인된 공고입니다.",
-    "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "NAVER Cloud",
-    "url": "https://recruit.navercorp.com/rcrt/list.do?srchClassCd=1000000#n",
-    "title": "[네이버랩스] Robot Manipulation Data Engineer 모집 부서 Tech 모집 분야 AI/ML 모집 경력 무관 근로 조건 정규 모집 기간 2026.10.22 ~ 2026.11.01",
-    "snippet": "공식 채용 원문에서 데이터 엔지니어링 연관성이 확인된 공고입니다.",
-    "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "크래프톤",
@@ -317,7 +261,55 @@
     "title": "2027 크래프톤 채용연계형 인턴십 더보기",
     "snippet": "공식 채용 원문에서 비즈니스 분석 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "쿠팡",
+    "url": "https://www.coupang.jobs/en/jobs/8316768/쿠팡로지스틱스서비스-물류-데이터-분석-담당자-신입-가능/?gh_jid=8316768",
+    "title": "[쿠팡로지스틱스서비스] 물류 데이터 분석 담당자 (신입 가능)",
+    "snippet": "공식 채용 원문에서 보안 / 인프라 연관성이 확인된 공고입니다.",
+    "reason": "existing_HTTPError",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "쿠팡",
+    "url": "https://www.coupang.jobs/kr/jobs/8316768/쿠팡로지스틱스서비스-물류-데이터-분석-담당자-신입-가능/?gh_jid=8316768",
+    "title": "[쿠팡로지스틱스서비스] 물류 데이터 분석 담당자 (신입 가능)",
+    "snippet": "공식 채용 원문에서 보안 / 인프라 연관성이 확인된 공고입니다.",
+    "reason": "existing_HTTPError",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "쿠팡",
+    "url": "https://www.coupang.jobs/tw/jobs/8316768/쿠팡로지스틱스서비스-물류-데이터-분석-담당자-신입-가능/?gh_jid=8316768",
+    "title": "[쿠팡로지스틱스서비스] 물류 데이터 분석 담당자 (신입 가능)",
+    "snippet": "공식 채용 원문에서 보안 / 인프라 연관성이 확인된 공고입니다.",
+    "reason": "existing_HTTPError",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "NAVER",
+    "url": "https://recruit.navercorp.com/rcrt/list.do?srchClassCd=1000000#n",
+    "title": "[네이버랩스] Robot Manipulation Data Engineer 모집 부서 Tech 모집 분야 AI/ML 모집 경력 무관 근로 조건 정규 모집 기간 2026.10.22 ~ 2026.11.01",
+    "snippet": "공식 채용 원문에서 데이터 엔지니어링 연관성이 확인된 공고입니다.",
+    "reason": "existing_posting_not_found",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "NAVER Cloud",
+    "url": "https://recruit.navercorp.com/rcrt/list.do?srchClassCd=1000000#n",
+    "title": "[네이버랩스] Robot Manipulation Data Engineer 모집 부서 Tech 모집 분야 AI/ML 모집 경력 무관 근로 조건 정규 모집 기간 2026.10.22 ~ 2026.11.01",
+    "snippet": "공식 채용 원문에서 데이터 엔지니어링 연관성이 확인된 공고입니다.",
+    "reason": "existing_posting_not_found",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "크래프톤",
+    "url": "https://www.krafton.com/zh/careers/recruit-detail/?var_page=1&job=5127&search_list_cnt=10",
+    "title": "[AI Research Div.] AI Operation Manager (2년 이상 / 인턴)",
+    "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
+    "reason": "existing_posting_not_found",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "크래프톤",
@@ -325,15 +317,7 @@
     "title": "[AI Research Div.] Research Scientist - World Action Models (경력무관 / 인턴)",
     "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
     "reason": "existing_insufficient_text",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "크래프톤",
-    "url": "https://www.krafton.com/zh/careers/recruit-detail/?var_page=1&job=5163&search_list_cnt=10",
-    "title": "[AI Research Div.] Research Scientist - World Action Models (경력무관 / 인턴)",
-    "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
-    "reason": "existing_insufficient_text",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "크래프톤",
@@ -341,7 +325,15 @@
     "title": "[AI Research Div.] Research Scientist - World Action Models (경력무관 / 인턴)",
     "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
     "reason": "existing_insufficient_text",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "크래프톤",
+    "url": "https://www.krafton.com/zh/careers/recruit-detail/?var_page=1&job=5163&search_list_cnt=10",
+    "title": "[AI Research Div.] Research Scientist - World Action Models (경력무관 / 인턴)",
+    "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
+    "reason": "existing_insufficient_text",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "우리은행",
@@ -349,15 +341,7 @@
     "title": "채용정보 서브메뉴 추천 채용정보 (주)비트컴퓨터 AI MSP 베스핀글로벌의 멀티클라우드 엔지니어 인턴.. (~12/13) (주)삼성생명금융서비스 삼성생명금융서비스 신입 모집 초보자 환영 정착지원금 .. (~12/27",
     "snippet": "공식 채용 원문에서 데이터 엔지니어링 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "우리은행",
-    "url": "https://job.incruit.com/entry/jobpost.asp?job=2610290004130",
-    "title": "(주)엔씨 [인턴] NC AI 교육사업팀 K-뉴딜 아카데미 부산 캠퍼스 운영매니저 모집 (채용시 마감)",
-    "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
-    "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "우리은행",
@@ -365,7 +349,7 @@
     "title": "채용정보 서브메뉴 추천 채용정보 (주)비트컴퓨터 AI MSP 베스핀글로벌의 멀티클라우드 엔지니어 인턴.. (~12/13) 하나손해보험(주) 2027년 신입사원 채용(채용연계형 인턴) (~12/13) (주)삼성생명금융",
     "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "우리은행",
@@ -373,15 +357,15 @@
     "title": "(주)카카오페이 [어시스턴트] 유저리서치 업무 지원",
     "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "우리은행",
-    "url": "https://job.incruit.com/entry/jobpost.asp?job=2611030000018",
-    "title": "한국지엠 [2027 GMTCK 동계인턴십] Software and Electronics Engineering",
+    "url": "https://job.incruit.com/entry/jobpost.asp?job=2610290004130",
+    "title": "(주)엔씨 [인턴] NC AI 교육사업팀 K-뉴딜 아카데미 부산 캠퍼스 운영매니저 모집 (채용시 마감)",
     "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "크래프톤",
@@ -389,15 +373,7 @@
     "title": "[AI Frontier Div.] Research Assistant (일본어 능통자, 인턴)",
     "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "쿠팡",
-    "url": "https://www.coupang.jobs/kr/jobs/8332845/쿠팡-이츠-카탈로그-데이터-분석-및-운영개선-담당자-sql자동화-신입급/?gh_jid=8332845",
-    "title": "[쿠팡] 이츠 카탈로그 데이터 분석 및 운영개선 담당자 (SQL/자동화) - 신입급",
-    "snippet": "공식 채용 원문에서 데이터 / 디지털 연관성이 확인된 공고입니다.",
-    "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "크래프톤",
@@ -405,7 +381,7 @@
     "title": "[AI Frontier Div.] Research Assistant (일본어 능통자, 인턴)",
     "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "크래프톤",
@@ -413,7 +389,7 @@
     "title": "[AI Frontier Div.] Research Assistant (일본어 능통자, 인턴)",
     "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "쿠팡",
@@ -421,7 +397,15 @@
     "title": "[쿠팡] 이츠 카탈로그 데이터 분석 및 운영개선 담당자 (SQL/자동화) - 신입급",
     "snippet": "공식 채용 원문에서 데이터 / 디지털 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "쿠팡",
+    "url": "https://www.coupang.jobs/kr/jobs/8332845/쿠팡-이츠-카탈로그-데이터-분석-및-운영개선-담당자-sql자동화-신입급/?gh_jid=8332845",
+    "title": "[쿠팡] 이츠 카탈로그 데이터 분석 및 운영개선 담당자 (SQL/자동화) - 신입급",
+    "snippet": "공식 채용 원문에서 데이터 / 디지털 연관성이 확인된 공고입니다.",
+    "reason": "existing_posting_not_found",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "쿠팡",
@@ -429,15 +413,7 @@
     "title": "[쿠팡] 이츠 카탈로그 데이터 분석 및 운영개선 담당자 (SQL/자동화) - 신입급",
     "snippet": "공식 채용 원문에서 데이터 / 디지털 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "우리은행",
-    "url": "https://job.incruit.com/entry/jobpost.asp?job=2611050000016",
-    "title": "한국지엠 [2027 GMTCK 동계인턴십] Virtual Engineering",
-    "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
-    "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "우리은행",
@@ -445,7 +421,23 @@
     "title": "채용정보 서브메뉴 추천 채용정보 금호고속 주식회사 2026년 금호익스프레스 신입사원(사무직) 모집 (~11/06) (재)혁신형소형모듈원자로기술개발사업단 2026년도 제2차 직원 채용 모집요강 (~11/11) 현대엔지",
     "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "우리은행",
+    "url": "https://job.incruit.com/entry/jobpost.asp?job=2611030000018",
+    "title": "한국지엠 [2027 GMTCK 동계인턴십] Software and Electronics Engineering",
+    "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
+    "reason": "existing_posting_not_found",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "우리은행",
+    "url": "https://job.incruit.com/entry/jobpost.asp?job=2611050000016",
+    "title": "한국지엠 [2027 GMTCK 동계인턴십] Virtual Engineering",
+    "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
+    "reason": "existing_posting_not_found",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "우리은행",
@@ -453,7 +445,7 @@
     "title": "네이버클라우드 주식회사 [NAVER Cloud] B2B 브랜드 마케팅 (체험형 인턴)",
     "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "우리은행",
@@ -461,31 +453,15 @@
     "title": "주식회사 에이피알 [마케팅] 중국 이커머스 플랫폼 운영MD 채용연계형 인턴사원 모집",
     "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "우리은행",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611150000101",
-    "title": "(주)비스츠앤네이티브스 BANA 연예기획사 PR & 디지털 마케팅 어시스턴트",
-    "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
-    "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "SIMPAC그룹",
-    "url": "https://simpac.ninehire.site/job_posting/5pK3lnY5",
-    "title": "[SIMPAC 아뜰리에] Perfumer H 향수 큐레이터(전환형 계약직) 채용 시 마감 아뜰리에 경력 1년 이상 계약직 Perfumer H 신세계백화점 본점(명동) · Perfumer H 플래그십스토어",
+    "url": "https://simpac.ninehire.site/job_posting/smMvG13Y",
+    "title": "[SIMPAC KDA] 자동화설계 경력직 KDA 관리직 자동화설계 경력 무관 정규직 심팩케이디에이",
     "snippet": "공식 채용 원문에서 데이터 / 디지털 연관성이 확인된 공고입니다.",
-    "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "우리은행",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2610270003803",
-    "title": "[신사업] 사업개발 인턴 (체험형)",
-    "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
-    "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "reason": "existing_HTTPError",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "우리은행",
@@ -493,7 +469,15 @@
     "title": "채용정보 서브메뉴 추천 채용정보 (주)비트컴퓨터 AI MSP 베스핀글로벌의 멀티클라우드 엔지니어 인턴.. (~12/13) 하나손해보험(주) 2027년 신입사원 채용(채용연계형 인턴) (~12/13) (주)삼성생명금융",
     "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "SIMPAC그룹",
+    "url": "https://simpac.ninehire.site/job_posting/5pK3lnY5",
+    "title": "[SIMPAC 아뜰리에] Perfumer H 향수 큐레이터(전환형 계약직) 채용 시 마감 아뜰리에 경력 1년 이상 계약직 Perfumer H 신세계백화점 본점(명동) · Perfumer H 플래그십스토어",
+    "snippet": "공식 채용 원문에서 데이터 / 디지털 연관성이 확인된 공고입니다.",
+    "reason": "existing_posting_not_found",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "SIMPAC그룹",
@@ -501,15 +485,7 @@
     "title": "[SIMPAC 아뜰리에] Perfumer H 향수 큐레이터(파트타이머) 채용 시 마감 아뜰리에 Scent Curator 경력 무관 아르바이트 Perfumer H 플래그십스토어 · Perfumer H 신세계백화점 본점",
     "snippet": "공식 채용 원문에서 데이터 / 디지털 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "SIMPAC그룹",
-    "url": "https://simpac.ninehire.site/job_posting/eLUgJ8zD",
-    "title": "[SIMPAC프레스] 기계설계 수시채용 인재 POOL (관리직) 상시 모집 프레스 신입 정규직 SIMPAC",
-    "snippet": "공식 채용 원문에서 데이터 / 디지털 연관성이 확인된 공고입니다.",
-    "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "SIMPAC그룹",
@@ -517,7 +493,23 @@
     "title": "[SIMPAC프레스] R&D 수시채용 인재 POOL (관리직) 상시 모집 프레스 신입 정규직 SIMPAC",
     "snippet": "공식 채용 원문에서 데이터 / 디지털 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "우리은행",
+    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611150000101",
+    "title": "(주)비스츠앤네이티브스 BANA 연예기획사 PR & 디지털 마케팅 어시스턴트",
+    "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
+    "reason": "existing_posting_not_found",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "SIMPAC그룹",
+    "url": "https://simpac.ninehire.site/job_posting/eLUgJ8zD",
+    "title": "[SIMPAC프레스] 기계설계 수시채용 인재 POOL (관리직) 상시 모집 프레스 신입 정규직 SIMPAC",
+    "snippet": "공식 채용 원문에서 데이터 / 디지털 연관성이 확인된 공고입니다.",
+    "reason": "existing_posting_not_found",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "SIMPAC그룹",
@@ -525,15 +517,15 @@
     "title": "[SIMPAC프레스] 전기설계 수시채용 인재 POOL (관리직) 상시 모집 프레스 신입 정규직 SIMPAC",
     "snippet": "공식 채용 원문에서 데이터 / 디지털 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "우리은행",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611200001676",
-    "title": "[NEOPHARM] 2026년 하반기 수시채용 - 퍼포먼스마케터, 해외영업, 해외마케팅, H&B, 병원영업, 화장품의원영업, 생산, AI엔지니어(인턴)",
+    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2610270003803",
+    "title": "[신사업] 사업개발 인턴 (체험형)",
     "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "카카오",
@@ -541,15 +533,15 @@
     "title": "Foundation Model Research Engineer_인턴",
     "snippet": "공식 채용 원문에서 AI / ML 연관성이 확인된 공고입니다.",
     "reason": "existing_insufficient_text",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "우리은행",
-    "url": "https://job.incruit.com/entry/jobpost.asp?job=2611160005154",
-    "title": "네이버클라우드 주식회사 [NAVER Cloud] 글로벌 신사업 개발 (체험형 인턴)",
+    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611200001676",
+    "title": "[NEOPHARM] 2026년 하반기 수시채용 - 퍼포먼스마케터, 해외영업, 해외마케팅, H&B, 병원영업, 화장품의원영업, 생산, AI엔지니어(인턴)",
     "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "카카오",
@@ -557,23 +549,15 @@
     "title": "부동산자산관리 지원_어시스턴트",
     "snippet": "공식 채용 원문에서 비즈니스 분석 연관성이 확인된 공고입니다.",
     "reason": "existing_insufficient_text",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "우리은행",
-    "url": "https://job.incruit.com/entry/jobpost.asp?job=2611300004516",
-    "title": "한국보훈복지의료공단 [본사] AI 체험형 청년인턴 채용",
+    "url": "https://job.incruit.com/entry/jobpost.asp?job=2611160005154",
+    "title": "네이버클라우드 주식회사 [NAVER Cloud] 글로벌 신사업 개발 (체험형 인턴)",
     "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
-  },
-  {
-    "company": "토스",
-    "url": "https://toss.im/career/job-detail?job_id=7342236003&sub_position_id=7342236003&company=%ED%86%A0%EC%8A%A4&job_category=engineering",
-    "title": "IDC Assistant (단기계약직) 인프라 · IDC 토스",
-    "snippet": "공식 채용 원문에서 보안 / 인프라 연관성이 확인된 공고입니다.",
-    "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "토스",
@@ -581,7 +565,15 @@
     "title": "Information Security Specialist Security · 정보보안 · 보안정책 · 신입 페이먼츠",
     "snippet": "공식 채용 원문에서 클라우드 / 플랫폼 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "토스",
+    "url": "https://toss.im/career/job-detail?job_id=7342236003&sub_position_id=7342236003&company=%ED%86%A0%EC%8A%A4&job_category=engineering",
+    "title": "IDC Assistant (단기계약직) 인프라 · IDC 토스",
+    "snippet": "공식 채용 원문에서 보안 / 인프라 연관성이 확인된 공고입니다.",
+    "reason": "existing_posting_not_found",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "토스",
@@ -589,7 +581,15 @@
     "title": "QA Assistant 기능 테스트 · 서비스 모니터링 · 이슈 리포팅 뱅크",
     "snippet": "공식 채용 원문에서 QA / 테스트 연관성이 확인된 공고입니다.",
     "reason": "existing_posting_not_found",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
+  },
+  {
+    "company": "우리은행",
+    "url": "https://job.incruit.com/entry/jobpost.asp?job=2611300004516",
+    "title": "한국보훈복지의료공단 [본사] AI 체험형 청년인턴 채용",
+    "snippet": "공식 채용 원문에서 SW / 백엔드 연관성이 확인된 공고입니다.",
+    "reason": "existing_posting_not_found",
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "삼성전자",
@@ -598,7 +598,7 @@
     "snippet": "삼성글로벌리서치",
     "discoveredBy": "official_page",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "삼성SDS",
@@ -607,7 +607,7 @@
     "snippet": "삼성글로벌리서치",
     "discoveredBy": "official_page",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "삼성디스플레이",
@@ -616,7 +616,7 @@
     "snippet": "삼성글로벌리서치",
     "discoveredBy": "official_page",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "삼성SDI",
@@ -625,7 +625,7 @@
     "snippet": "삼성글로벌리서치",
     "discoveredBy": "official_page",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "삼성전기",
@@ -634,7 +634,7 @@
     "snippet": "삼성글로벌리서치",
     "discoveredBy": "official_page",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "삼성생명",
@@ -643,16 +643,16 @@
     "snippet": "삼성글로벌리서치",
     "discoveredBy": "official_page",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "삼성화재",
     "url": "https://www.samsungcareers.com/subsid/detail/E21?recruitId=23623",
     "title": "경력사원 채용(IT보안)",
-    "snippet": "공유 채용 공고를 공유할 수 있습니다. 스크랩 관심 공고로 스크랩할 수 있습니다. 삼성화재 경력사원 채용(IT보안) 경력 2026. 12. 03 ~ 2026. 12. 07 D- 1 정보보호 정책 모의 해킹 보안 아키텍트",
+    "snippet": "공유 채용 공고를 공유할 수 있습니다. 스크랩 관심 공고로 스크랩할 수 있습니다. 삼성화재 경력사원 채용(IT보안) 경력 2026. 12. 03 ~ 2026. 12. 07 D- Day 정보보호 정책 모의 해킹 보안 아키텍트",
     "discoveredBy": "official_api",
     "reason": "career_only",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "삼성화재",
@@ -661,7 +661,7 @@
     "snippet": "삼성글로벌리서치",
     "discoveredBy": "official_page",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "삼성카드",
@@ -670,7 +670,7 @@
     "snippet": "삼성글로벌리서치",
     "discoveredBy": "official_page",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "삼성증권",
@@ -679,7 +679,7 @@
     "snippet": "삼성글로벌리서치",
     "discoveredBy": "official_page",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "삼성물산",
@@ -688,7 +688,7 @@
     "snippet": "삼성글로벌리서치",
     "discoveredBy": "official_page",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "현대자동차",
@@ -697,7 +697,7 @@
     "snippet": "",
     "discoveredBy": "sitemap",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "현대자동차",
@@ -706,7 +706,7 @@
     "snippet": "",
     "discoveredBy": "sitemap",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "현대자동차",
@@ -715,7 +715,7 @@
     "snippet": "",
     "discoveredBy": "sitemap",
     "reason": "insufficient_text",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "기아",
@@ -724,7 +724,7 @@
     "snippet": "",
     "discoveredBy": "sitemap",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "기아",
@@ -733,7 +733,7 @@
     "snippet": "",
     "discoveredBy": "sitemap",
     "reason": "insufficient_text",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "기아",
@@ -742,7 +742,7 @@
     "snippet": "",
     "discoveredBy": "sitemap",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "기아",
@@ -751,7 +751,7 @@
     "snippet": "",
     "discoveredBy": "sitemap",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "기아",
@@ -760,7 +760,7 @@
     "snippet": "",
     "discoveredBy": "sitemap",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "기아",
@@ -769,7 +769,7 @@
     "snippet": "",
     "discoveredBy": "sitemap",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "기아",
@@ -778,7 +778,7 @@
     "snippet": "",
     "discoveredBy": "sitemap",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "기아",
@@ -787,7 +787,7 @@
     "snippet": "",
     "discoveredBy": "sitemap",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "기아",
@@ -796,7 +796,7 @@
     "snippet": "",
     "discoveredBy": "sitemap",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "기아",
@@ -805,7 +805,7 @@
     "snippet": "",
     "discoveredBy": "sitemap",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "기아",
@@ -814,7 +814,7 @@
     "snippet": "",
     "discoveredBy": "sitemap",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   },
   {
     "company": "기아",
@@ -823,6 +823,6 @@
     "snippet": "",
     "discoveredBy": "sitemap",
     "reason": "not_job_posting",
-    "checkedAt": "2026-12-06T16:38:34+09:00"
+    "checkedAt": "2026-12-07T02:55:25+09:00"
   }
 ]
