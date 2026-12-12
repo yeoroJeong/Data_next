@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T00:11:41+09:00",
+  "updatedAt": "2026-12-12T23:50:27+09:00",
   "jobs": [
     {
       "id": "3c54954ddff22d7b",
@@ -17,7 +17,7 @@
       "source": "NAVER 공식 채용",
       "initial": "NA",
       "color": "orange",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "1cfb32b68c6f6e6f",
@@ -34,7 +34,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "4808a519465fafa2",
@@ -51,7 +51,7 @@
       "source": "롯데이노베이트 공식 채용",
       "initial": "롯데",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "c277e4d5b17519f3",
@@ -68,7 +68,7 @@
       "source": "현대모비스 공식 채용",
       "initial": "현대",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "ff9eb063b555ae3f",
@@ -85,7 +85,7 @@
       "source": "현대모비스 공식 채용",
       "initial": "현대",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "b9c8007aa7cf7927",
@@ -102,7 +102,7 @@
       "source": "현대모비스 공식 채용",
       "initial": "현대",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "112787960af7be16",
@@ -119,7 +119,7 @@
       "source": "현대모비스 공식 채용",
       "initial": "현대",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "12933092a6fe7fc2",
@@ -136,7 +136,7 @@
       "source": "현대모비스 공식 채용",
       "initial": "현대",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "18d9924230c0b6d7",
@@ -153,7 +153,7 @@
       "source": "현대모비스 공식 채용",
       "initial": "현대",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "32be7eedb4516ec9",
@@ -170,7 +170,7 @@
       "source": "현대모비스 공식 채용",
       "initial": "현대",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "3ad99cdecf5f523b",
@@ -187,7 +187,7 @@
       "source": "현대모비스 공식 채용",
       "initial": "현대",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "8d0f791a5d51c2ee",
@@ -204,7 +204,7 @@
       "source": "현대모비스 공식 채용",
       "initial": "현대",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "8a8f06bea940043d",
@@ -221,7 +221,7 @@
       "source": "NAVER 공식 채용",
       "initial": "NA",
       "color": "orange",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "c4cd3d660ffed13b",
@@ -238,7 +238,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "359424749721eb69",
@@ -272,7 +272,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "c4315448b055701f",
@@ -306,7 +306,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "fc93c1591da1b5a2",
@@ -340,7 +340,7 @@
       "source": "카카오페이 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "ac239e4bbec74485",
@@ -357,7 +357,7 @@
       "source": "카카오페이 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "c720d7351093eca9",
@@ -374,7 +374,7 @@
       "source": "카카오페이 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "15af525206778277",
@@ -391,7 +391,7 @@
       "source": "카카오페이 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "9e18838c21fe1de5",
@@ -408,7 +408,7 @@
       "source": "카카오페이 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "e3d871299e9e192c",
@@ -855,7 +855,7 @@
       "source": "크래프톤 공식 채용",
       "initial": "크래",
       "color": "orange",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "b9fff7b28f30ab6b",
@@ -974,7 +974,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "06e1e2431719059c",
@@ -1025,7 +1025,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "8d79c0a2ed763082",
@@ -1047,7 +1047,7 @@
     {
       "id": "fdf00aaec6f6bb64",
       "company": "우리은행",
-      "title": "채용정보 서브메뉴 추천 채용정보 쌍용건설(주) 2027년 쌍용건설 신입사원 채용 (~12/14) (사)한국신용정보원 한국신용정보원 2027년도 상반기 직원 채용 공고 (~12/21) 유한킴벌리(주) [유한킴벌리] 2",
+      "title": "채용정보 서브메뉴 추천 채용정보 동국제약(주) 신입/경력 채용(Global/관리/마케팅/영업/디자인/개발/.. (~12/17) (주)신세계인터내셔날 경력직 상시모집(사무실) (~01/10) (주)비지에프리테일 [BG",
       "kind": "신입 · 정규직",
       "place": "원문 확인",
       "deadline": null,
@@ -1059,7 +1059,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-10T23:30+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "b19c0b12a2881a08",
@@ -1076,7 +1076,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "6518b9dbb5d80019",
@@ -1110,7 +1110,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "918cd09b1d9cc638",
@@ -1229,7 +1229,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "b56c74d5c538c509",
@@ -1314,7 +1314,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "a8e712b6add82ff3",
@@ -1433,7 +1433,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "27ea38cb258e5e38",
@@ -1450,7 +1450,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "3c9f1833e8db6d8d",
@@ -1535,7 +1535,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "a0e2b8b379eaeac7",
@@ -1654,7 +1654,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "b0e883b55bd891f7",
@@ -1739,7 +1739,7 @@
       "source": "카카오 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "41a47a2ba1450302",
@@ -1756,7 +1756,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "3d9d9b0d2b20002d",
@@ -1773,7 +1773,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "67a51e8caaa5ce28",
@@ -1790,7 +1790,7 @@
       "source": "쿠팡 공식 채용",
       "initial": "쿠팡",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "0dd24764a6b29188",
@@ -1807,7 +1807,7 @@
       "source": "쿠팡 공식 채용",
       "initial": "쿠팡",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "98df09d4c0b7ae4e",
@@ -1824,7 +1824,7 @@
       "source": "쿠팡 공식 채용",
       "initial": "쿠팡",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "07d583d244b5b702",
@@ -1841,7 +1841,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "4cf9d57b7a84d6c8",
@@ -1858,7 +1858,7 @@
       "source": "카카오 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "e05519724dd5c7eb",
@@ -1892,7 +1892,7 @@
       "source": "토스 공식 채용",
       "initial": "토스",
       "color": "green",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "602b2acd3ccb4312",
@@ -1909,7 +1909,7 @@
       "source": "토스 공식 채용",
       "initial": "토스",
       "color": "green",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "295305c54bacf2c8",
@@ -1926,7 +1926,7 @@
       "source": "토스 공식 채용",
       "initial": "토스",
       "color": "green",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "9cff77f9ab4c3e76",
@@ -1960,7 +1960,7 @@
       "source": "크래프톤 공식 채용",
       "initial": "크래",
       "color": "orange",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "3e4f62f59e0fecec",
@@ -1977,7 +1977,7 @@
       "source": "크래프톤 공식 채용",
       "initial": "크래",
       "color": "orange",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "f534011c1014f6e6",
@@ -1994,7 +1994,7 @@
       "source": "크래프톤 공식 채용",
       "initial": "크래",
       "color": "orange",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "85e3dd33eac3003e",
@@ -2011,7 +2011,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     },
     {
       "id": "aae6788a7e1ee390",
@@ -2028,7 +2028,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-12T00:11+09:00"
+      "verifiedAt": "2026-12-12T23:50+09:00"
     }
   ]
 }

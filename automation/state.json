@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-12T00:11:41+09:00",
+  "lastRunAt": "2026-12-12T23:50:27+09:00",
   "companies": {
     "삼성전자": {
       "discovered": 17,
@@ -478,13 +478,16 @@
       "rejected": {}
     },
     "쿠팡": {
-      "discovered": 15,
+      "discovered": 27,
       "verified": 0,
       "sources": {
-        "official_page": 15
+        "official_page": 27
       },
       "errors": [],
-      "rejected": {}
+      "rejected": {
+        "eligibility_unconfirmed": 9,
+        "career_only": 6
+      }
     },
     "우아한형제들": {
       "discovered": 0,
@@ -503,10 +506,11 @@
       "rejected": {}
     },
     "토스": {
-      "discovered": 135,
+      "discovered": 139,
       "verified": 3,
       "sources": {
-        "official_page": 135
+        "official_page": 135,
+        "bing": 4
       },
       "errors": [],
       "rejected": {
@@ -580,10 +584,11 @@
       "rejected": {}
     },
     "크래프톤": {
-      "discovered": 75,
+      "discovered": 79,
       "verified": 4,
       "sources": {
-        "official_page": 75
+        "official_page": 75,
+        "bing": 4
       },
       "errors": [],
       "rejected": {
@@ -631,17 +636,16 @@
       "rejected": {}
     },
     "우리은행": {
-      "discovered": 190,
-      "verified": 3,
+      "discovered": 188,
+      "verified": 2,
       "sources": {
-        "official_page": 190
+        "official_page": 188
       },
       "errors": [],
       "rejected": {
-        "not_job_posting": 5,
+        "not_job_posting": 4,
         "career_only": 4,
-        "eligibility_unconfirmed": 8,
-        "advanced_degree_required": 1
+        "eligibility_unconfirmed": 9
       }
     },
     "NH농협은행": {
@@ -665,7 +669,7 @@
       "verified": 0,
       "sources": {},
       "errors": [
-        "official_page:HTTPError"
+        "official_page:ConnectionError"
       ],
       "rejected": {}
     },
@@ -722,18 +726,22 @@
       }
     },
     "POSCO DX": {
+      "discovered": 2,
+      "verified": 0,
+      "sources": {
+        "bing": 2
+      },
+      "errors": [],
+      "rejected": {
+        "not_job_posting": 1
+      }
+    },
+    "포스코": {
       "discovered": 3,
       "verified": 0,
       "sources": {
         "bing": 3
       },
-      "errors": [],
-      "rejected": {}
-    },
-    "포스코": {
-      "discovered": 0,
-      "verified": 0,
-      "sources": {},
       "errors": [],
       "rejected": {}
     },
@@ -782,7 +790,9 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:ConnectTimeout"
+      ],
       "rejected": {}
     },
     "한국장학재단": {
@@ -800,7 +810,9 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:ConnectTimeout"
+      ],
       "rejected": {}
     },
     "한국전력공사": {
@@ -956,6 +968,6 @@
     "published": 119,
     "automatic": 118,
     "curated": 1,
-    "review": 456
+    "review": 481
   }
 }
