@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-13T22:30:59+09:00",
+  "lastRunAt": "2026-12-14T23:12:44+09:00",
   "companies": {
     "삼성전자": {
       "discovered": 17,
@@ -259,15 +259,16 @@
       }
     },
     "현대모비스": {
-      "discovered": 27,
-      "verified": 9,
+      "discovered": 24,
+      "verified": 11,
       "sources": {
-        "official_page": 27
+        "official_page": 24
       },
       "errors": [],
       "rejected": {
         "not_job_posting": 1,
-        "eligibility_unconfirmed": 4
+        "career_only": 1,
+        "eligibility_unconfirmed": 2
       }
     },
     "현대로템": {
@@ -407,16 +408,16 @@
       "rejected": {}
     },
     "NAVER": {
-      "discovered": 36,
-      "verified": 2,
+      "discovered": 26,
+      "verified": 1,
       "sources": {
-        "official_api": 28,
+        "official_api": 18,
         "official_page": 8
       },
       "errors": [],
       "rejected": {
-        "not_data_track": 23,
-        "career_only": 3,
+        "not_data_track": 16,
+        "career_only": 1,
         "not_job_posting": 2
       }
     },
@@ -435,33 +436,36 @@
       }
     },
     "카카오": {
-      "discovered": 0,
-      "verified": 0,
-      "sources": {},
-      "errors": [
-        "official_api:ConnectTimeout",
-        "official_page:ConnectTimeout"
-      ],
-      "rejected": {}
+      "discovered": 35,
+      "verified": 2,
+      "sources": {
+        "official_api": 35
+      },
+      "errors": [],
+      "rejected": {
+        "career_only": 5,
+        "advanced_degree_required": 4,
+        "not_data_track": 24
+      }
     },
     "카카오모빌리티": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
       "errors": [
-        "official_page:ConnectTimeout"
+        "official_page:HTTPError"
       ],
       "rejected": {}
     },
     "카카오페이": {
-      "discovered": 45,
+      "discovered": 44,
       "verified": 5,
       "sources": {
-        "official_page": 45
+        "official_page": 44
       },
       "errors": [],
       "rejected": {
-        "senior_career_required": 12,
+        "senior_career_required": 11,
         "career_only": 8
       }
     },
@@ -475,15 +479,15 @@
       "rejected": {}
     },
     "쿠팡": {
-      "discovered": 27,
+      "discovered": 21,
       "verified": 0,
       "sources": {
-        "official_page": 27
+        "official_page": 21
       },
       "errors": [],
       "rejected": {
-        "career_only": 3,
-        "eligibility_unconfirmed": 9
+        "eligibility_unconfirmed": 3,
+        "career_only": 3
       }
     },
     "우아한형제들": {
@@ -503,14 +507,14 @@
       "rejected": {}
     },
     "토스": {
-      "discovered": 135,
+      "discovered": 137,
       "verified": 3,
       "sources": {
-        "official_page": 135
+        "official_page": 137
       },
       "errors": [],
       "rejected": {
-        "eligibility_unconfirmed": 64,
+        "eligibility_unconfirmed": 66,
         "not_job_posting": 1,
         "expired": 15,
         "career_only": 7
@@ -580,24 +584,26 @@
       "rejected": {}
     },
     "크래프톤": {
-      "discovered": 75,
+      "discovered": 77,
       "verified": 4,
       "sources": {
-        "official_page": 75
+        "official_page": 75,
+        "bing": 2
       },
       "errors": [],
       "rejected": {
         "eligibility_unconfirmed": 11,
-        "career_only": 3
+        "career_only": 3,
+        "not_job_posting": 2
       }
     },
     "엔씨소프트": {
-      "discovered": 0,
+      "discovered": 5,
       "verified": 0,
-      "sources": {},
-      "errors": [
-        "official_page:ReadTimeout"
-      ],
+      "sources": {
+        "official_page": 5
+      },
+      "errors": [],
       "rejected": {}
     },
     "스마일게이트": {
@@ -620,15 +626,15 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:ConnectionError"
+      ],
       "rejected": {}
     },
     "하나은행": {
-      "discovered": 3,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "bing": 3
-      },
+      "sources": {},
       "errors": [],
       "rejected": {}
     },
@@ -636,14 +642,13 @@
       "discovered": 188,
       "verified": 3,
       "sources": {
-        "official_page": 184,
-        "bing": 4
+        "official_page": 188
       },
       "errors": [],
       "rejected": {
         "not_job_posting": 4,
-        "career_only": 4,
-        "eligibility_unconfirmed": 8,
+        "career_only": 5,
+        "eligibility_unconfirmed": 12,
         "advanced_degree_required": 1
       }
     },
@@ -725,11 +730,15 @@
       }
     },
     "POSCO DX": {
-      "discovered": 0,
+      "discovered": 1,
       "verified": 0,
-      "sources": {},
+      "sources": {
+        "bing": 1
+      },
       "errors": [],
-      "rejected": {}
+      "rejected": {
+        "not_job_posting": 1
+      }
     },
     "포스코": {
       "discovered": 0,
@@ -833,9 +842,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectionError"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한화투자증권": {
@@ -913,7 +920,9 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:ConnectionError"
+      ],
       "rejected": {}
     },
     "효성그룹": {
@@ -956,9 +965,9 @@
     }
   },
   "summary": {
-    "published": 119,
-    "automatic": 118,
+    "published": 120,
+    "automatic": 119,
     "curated": 1,
-    "review": 459
+    "review": 470
   }
 }
