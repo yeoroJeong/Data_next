@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-18T14:27:37+09:00",
+  "lastRunAt": "2026-12-19T00:47:16+09:00",
   "companies": {
     "삼성전자": {
       "discovered": 17,
@@ -297,10 +297,10 @@
       "rejected": {}
     },
     "현대캐피탈": {
-      "discovered": 12,
+      "discovered": 11,
       "verified": 0,
       "sources": {
-        "sitemap": 12
+        "sitemap": 11
       },
       "errors": [],
       "rejected": {}
@@ -341,10 +341,10 @@
       "rejected": {}
     },
     "롯데이노베이트": {
-      "discovered": 39,
+      "discovered": 36,
       "verified": 0,
       "sources": {
-        "official_page": 39
+        "official_page": 36
       },
       "errors": [],
       "rejected": {
@@ -353,10 +353,10 @@
       }
     },
     "롯데쇼핑": {
-      "discovered": 39,
+      "discovered": 36,
       "verified": 0,
       "sources": {
-        "official_page": 39
+        "official_page": 36
       },
       "errors": [],
       "rejected": {
@@ -365,10 +365,10 @@
       }
     },
     "롯데카드": {
-      "discovered": 39,
+      "discovered": 36,
       "verified": 0,
       "sources": {
-        "official_page": 39
+        "official_page": 36
       },
       "errors": [],
       "rejected": {
@@ -377,10 +377,10 @@
       }
     },
     "롯데e커머스": {
-      "discovered": 39,
+      "discovered": 36,
       "verified": 0,
       "sources": {
-        "official_page": 39
+        "official_page": 36
       },
       "errors": [],
       "rejected": {
@@ -410,10 +410,10 @@
       "rejected": {}
     },
     "NAVER": {
-      "discovered": 26,
-      "verified": 1,
+      "discovered": 27,
+      "verified": 2,
       "sources": {
-        "official_api": 18,
+        "official_api": 19,
         "official_page": 8
       },
       "errors": [],
@@ -424,15 +424,15 @@
       }
     },
     "NAVER Cloud": {
-      "discovered": 12,
+      "discovered": 11,
       "verified": 0,
       "sources": {
-        "official_api": 4,
+        "official_api": 3,
         "official_page": 8
       },
       "errors": [],
       "rejected": {
-        "eligibility_unconfirmed": 2,
+        "eligibility_unconfirmed": 1,
         "career_only": 2,
         "not_job_posting": 2
       }
@@ -460,14 +460,15 @@
       "rejected": {}
     },
     "카카오페이": {
-      "discovered": 45,
+      "discovered": 47,
       "verified": 5,
       "sources": {
-        "official_page": 45
+        "official_page": 47
       },
       "errors": [],
       "rejected": {
-        "career_only": 9,
+        "career_only": 10,
+        "excluded_role": 1,
         "senior_career_required": 12
       }
     },
@@ -481,14 +482,14 @@
       "rejected": {}
     },
     "쿠팡": {
-      "discovered": 24,
+      "discovered": 33,
       "verified": 0,
       "sources": {
-        "official_page": 24
+        "official_page": 33
       },
       "errors": [],
       "rejected": {
-        "career_only": 3,
+        "career_only": 12,
         "eligibility_unconfirmed": 6
       }
     },
@@ -500,23 +501,23 @@
       "rejected": {}
     },
     "당근": {
-      "discovered": 30,
+      "discovered": 31,
       "verified": 0,
       "sources": {
-        "official_page": 30
+        "official_page": 31
       },
       "errors": [],
       "rejected": {}
     },
     "토스": {
       "discovered": 132,
-      "verified": 2,
+      "verified": 3,
       "sources": {
         "official_page": 132
       },
       "errors": [],
       "rejected": {
-        "eligibility_unconfirmed": 63,
+        "eligibility_unconfirmed": 62,
         "not_job_posting": 1,
         "expired": 14,
         "career_only": 7
@@ -541,17 +542,13 @@
       "rejected": {}
     },
     "쏘카": {
-      "discovered": 7,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "bing": 7
-      },
+      "sources": {},
       "errors": [
         "official_page:HTTPError"
       ],
-      "rejected": {
-        "not_job_posting": 1
-      }
+      "rejected": {}
     },
     "컬리": {
       "discovered": 0,
@@ -641,24 +638,16 @@
       "rejected": {}
     },
     "우리은행": {
-      "discovered": 185,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "official_page": 185
-      },
+      "sources": {},
       "errors": [],
-      "rejected": {
-        "not_job_posting": 4,
-        "career_only": 1,
-        "eligibility_unconfirmed": 7
-      }
+      "rejected": {}
     },
     "NH농협은행": {
-      "discovered": 7,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "official_page": 7
-      },
+      "sources": {},
       "errors": [],
       "rejected": {}
     },
@@ -731,13 +720,17 @@
       }
     },
     "POSCO DX": {
-      "discovered": 0,
+      "discovered": 2,
       "verified": 0,
-      "sources": {},
+      "sources": {
+        "bing": 2
+      },
       "errors": [
         "official_page:ConnectionError"
       ],
-      "rejected": {}
+      "rejected": {
+        "not_job_posting": 1
+      }
     },
     "포스코": {
       "discovered": 0,
@@ -809,9 +802,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한국전력공사": {
@@ -836,7 +827,9 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:ConnectTimeout"
+      ],
       "rejected": {}
     },
     "NH농협손해보험": {
@@ -943,10 +936,10 @@
       "rejected": {}
     },
     "롯데그룹": {
-      "discovered": 39,
+      "discovered": 36,
       "verified": 0,
       "sources": {
-        "official_page": 39
+        "official_page": 36
       },
       "errors": [],
       "rejected": {
@@ -955,19 +948,17 @@
       }
     },
     "하나카드": {
-      "discovered": 1,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "official_page": 1
-      },
+      "sources": {},
       "errors": [],
       "rejected": {}
     }
   },
   "summary": {
-    "published": 112,
-    "automatic": 111,
+    "published": 114,
+    "automatic": 113,
     "curated": 1,
-    "review": 482
+    "review": 483
   }
 }
