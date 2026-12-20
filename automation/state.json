@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-20T14:06:35+09:00",
+  "lastRunAt": "2026-12-21T00:15:52+09:00",
   "companies": {
     "삼성전자": {
       "discovered": 17,
@@ -298,7 +298,9 @@
       "sources": {
         "sitemap": 26
       },
-      "errors": [],
+      "errors": [
+        "official_page:ConnectionError"
+      ],
       "rejected": {}
     },
     "현대카드": {
@@ -355,16 +357,13 @@
       "rejected": {}
     },
     "롯데이노베이트": {
-      "discovered": 30,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "official_page": 30
-      },
-      "errors": [],
-      "rejected": {
-        "eligibility_unconfirmed": 1,
-        "career_only": 1
-      }
+      "sources": {},
+      "errors": [
+        "official_page:ReadTimeout"
+      ],
+      "rejected": {}
     },
     "롯데쇼핑": {
       "discovered": 30,
@@ -379,16 +378,13 @@
       }
     },
     "롯데카드": {
-      "discovered": 30,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "official_page": 30
-      },
-      "errors": [],
-      "rejected": {
-        "eligibility_unconfirmed": 1,
-        "career_only": 1
-      }
+      "sources": {},
+      "errors": [
+        "official_page:ReadTimeout"
+      ],
+      "rejected": {}
     },
     "롯데e커머스": {
       "discovered": 30,
@@ -438,15 +434,14 @@
       }
     },
     "NAVER Cloud": {
-      "discovered": 11,
+      "discovered": 10,
       "verified": 0,
       "sources": {
-        "official_api": 3,
+        "official_api": 2,
         "official_page": 8
       },
       "errors": [],
       "rejected": {
-        "eligibility_unconfirmed": 1,
         "career_only": 2,
         "not_job_posting": 2
       }
@@ -524,10 +519,11 @@
       "rejected": {}
     },
     "토스": {
-      "discovered": 132,
+      "discovered": 136,
       "verified": 3,
       "sources": {
-        "official_page": 132
+        "official_page": 132,
+        "bing": 4
       },
       "errors": [],
       "rejected": {
@@ -556,17 +552,13 @@
       "rejected": {}
     },
     "쏘카": {
-      "discovered": 4,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "bing": 4
-      },
+      "sources": {},
       "errors": [
         "official_page:HTTPError"
       ],
-      "rejected": {
-        "not_job_posting": 1
-      }
+      "rejected": {}
     },
     "컬리": {
       "discovered": 0,
@@ -605,10 +597,11 @@
       "rejected": {}
     },
     "크래프톤": {
-      "discovered": 75,
-      "verified": 4,
+      "discovered": 81,
+      "verified": 5,
       "sources": {
-        "official_page": 75
+        "official_page": 75,
+        "bing": 6
       },
       "errors": [],
       "rejected": {
@@ -656,17 +649,17 @@
       "rejected": {}
     },
     "우리은행": {
-      "discovered": 476,
-      "verified": 4,
+      "discovered": 482,
+      "verified": 1,
       "sources": {
-        "official_page": 476
+        "official_page": 478,
+        "bing": 4
       },
       "errors": [],
       "rejected": {
-        "not_job_posting": 5,
-        "career_only": 3,
-        "eligibility_unconfirmed": 21,
-        "advanced_degree_required": 1
+        "not_job_posting": 4,
+        "career_only": 1,
+        "eligibility_unconfirmed": 6
       }
     },
     "NH농협은행": {
@@ -709,10 +702,11 @@
       "rejected": {}
     },
     "신세계I&C": {
-      "discovered": 1,
+      "discovered": 2,
       "verified": 0,
       "sources": {
-        "official_page": 1
+        "official_page": 1,
+        "bing": 1
       },
       "errors": [],
       "rejected": {}
@@ -747,9 +741,11 @@
       }
     },
     "POSCO DX": {
-      "discovered": 0,
+      "discovered": 2,
       "verified": 0,
-      "sources": {},
+      "sources": {
+        "bing": 2
+      },
       "errors": [],
       "rejected": {}
     },
@@ -775,20 +771,21 @@
       "rejected": {}
     },
     "아모레퍼시픽": {
-      "discovered": 15,
+      "discovered": 18,
       "verified": 0,
       "sources": {
-        "official_page": 15
+        "official_page": 15,
+        "bing": 3
       },
       "errors": [],
-      "rejected": {
-        "eligibility_unconfirmed": 1
-      }
+      "rejected": {}
     },
     "BGF리테일": {
-      "discovered": 0,
+      "discovered": 1,
       "verified": 0,
-      "sources": {},
+      "sources": {
+        "bing": 1
+      },
       "errors": [],
       "rejected": {}
     },
@@ -967,19 +964,19 @@
       }
     },
     "하나카드": {
-      "discovered": 1,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "official_page": 1
-      },
-      "errors": [],
+      "sources": {},
+      "errors": [
+        "official_page:ConnectTimeout"
+      ],
       "rejected": {}
     }
   },
   "summary": {
-    "published": 118,
-    "automatic": 117,
+    "published": 117,
+    "automatic": 116,
     "curated": 1,
-    "review": 491
+    "review": 499
   }
 }
