@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-19T23:59:57+09:00",
+  "lastRunAt": "2026-12-20T14:06:35+09:00",
   "companies": {
     "삼성전자": {
       "discovered": 17,
@@ -177,49 +177,63 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:HTTPError"
+      ],
       "rejected": {}
     },
     "LG CNS": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:HTTPError"
+      ],
       "rejected": {}
     },
     "LG유플러스": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:HTTPError"
+      ],
       "rejected": {}
     },
     "LG디스플레이": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:HTTPError"
+      ],
       "rejected": {}
     },
     "LG에너지솔루션": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:HTTPError"
+      ],
       "rejected": {}
     },
     "LG화학": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:HTTPError"
+      ],
       "rejected": {}
     },
     "LG이노텍": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:HTTPError"
+      ],
       "rejected": {}
     },
     "현대자동차": {
@@ -270,21 +284,21 @@
       }
     },
     "현대로템": {
-      "discovered": 0,
+      "discovered": 25,
       "verified": 0,
-      "sources": {},
-      "errors": [
-        "official_page:HTTPError"
-      ],
+      "sources": {
+        "sitemap": 25
+      },
+      "errors": [],
       "rejected": {}
     },
     "현대글로비스": {
-      "discovered": 0,
+      "discovered": 26,
       "verified": 0,
-      "sources": {},
-      "errors": [
-        "official_page:HTTPError"
-      ],
+      "sources": {
+        "sitemap": 26
+      },
+      "errors": [],
       "rejected": {}
     },
     "현대카드": {
@@ -438,21 +452,24 @@
       }
     },
     "카카오": {
-      "discovered": 0,
-      "verified": 0,
-      "sources": {},
-      "errors": [
-        "official_api:ConnectTimeout",
-        "official_page:ConnectTimeout"
-      ],
-      "rejected": {}
+      "discovered": 29,
+      "verified": 3,
+      "sources": {
+        "official_api": 29
+      },
+      "errors": [],
+      "rejected": {
+        "career_only": 6,
+        "advanced_degree_required": 4,
+        "not_data_track": 16
+      }
     },
     "카카오모빌리티": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
       "errors": [
-        "official_page:ConnectTimeout"
+        "official_page:HTTPError"
       ],
       "rejected": {}
     },
@@ -479,14 +496,14 @@
       "rejected": {}
     },
     "쿠팡": {
-      "discovered": 36,
+      "discovered": 33,
       "verified": 0,
       "sources": {
-        "official_page": 36
+        "official_page": 33
       },
       "errors": [],
       "rejected": {
-        "career_only": 12,
+        "career_only": 9,
         "eligibility_unconfirmed": 9
       }
     },
@@ -539,13 +556,17 @@
       "rejected": {}
     },
     "쏘카": {
-      "discovered": 0,
+      "discovered": 4,
       "verified": 0,
-      "sources": {},
+      "sources": {
+        "bing": 4
+      },
       "errors": [
         "official_page:HTTPError"
       ],
-      "rejected": {}
+      "rejected": {
+        "not_job_posting": 1
+      }
     },
     "컬리": {
       "discovered": 0,
@@ -584,13 +605,16 @@
       "rejected": {}
     },
     "크래프톤": {
-      "discovered": 0,
-      "verified": 0,
-      "sources": {},
-      "errors": [
-        "official_page:HTTPError"
-      ],
-      "rejected": {}
+      "discovered": 75,
+      "verified": 4,
+      "sources": {
+        "official_page": 75
+      },
+      "errors": [],
+      "rejected": {
+        "eligibility_unconfirmed": 8,
+        "career_only": 3
+      }
     },
     "엔씨소프트": {
       "discovered": 5,
@@ -611,11 +635,9 @@
       "rejected": {}
     },
     "KB국민은행": {
-      "discovered": 1,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "bing": 1
-      },
+      "sources": {},
       "errors": [],
       "rejected": {}
     },
@@ -623,31 +645,28 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:HTTPError"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "하나은행": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:HTTPError"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "우리은행": {
-      "discovered": 478,
-      "verified": 0,
+      "discovered": 476,
+      "verified": 4,
       "sources": {
-        "official_page": 478
+        "official_page": 476
       },
       "errors": [],
       "rejected": {
-        "not_job_posting": 4,
+        "not_job_posting": 5,
         "career_only": 3,
-        "eligibility_unconfirmed": 7
+        "eligibility_unconfirmed": 21,
+        "advanced_degree_required": 1
       }
     },
     "NH농협은행": {
@@ -745,9 +764,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:HTTPError"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "두산디지털이노베이션": {
@@ -772,9 +789,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:HTTPError"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "이노션": {
@@ -790,9 +805,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한국장학재단": {
@@ -897,12 +910,12 @@
       "rejected": {}
     },
     "안랩": {
-      "discovered": 0,
+      "discovered": 27,
       "verified": 0,
-      "sources": {},
-      "errors": [
-        "official_page:HTTPError"
-      ],
+      "sources": {
+        "sitemap": 27
+      },
+      "errors": [],
       "rejected": {}
     },
     "삼성그룹": {
@@ -954,19 +967,19 @@
       }
     },
     "하나카드": {
-      "discovered": 0,
+      "discovered": 1,
       "verified": 0,
-      "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "sources": {
+        "official_page": 1
+      },
+      "errors": [],
       "rejected": {}
     }
   },
   "summary": {
-    "published": 115,
-    "automatic": 114,
+    "published": 118,
+    "automatic": 117,
     "curated": 1,
-    "review": 409
+    "review": 491
   }
 }
