@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T00:15:52+09:00",
+  "updatedAt": "2026-12-21T14:44:18+09:00",
   "jobs": [
     {
       "id": "8a8f06bea940043d",
@@ -17,7 +17,7 @@
       "source": "NAVER 공식 채용",
       "initial": "NA",
       "color": "orange",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "c4cd3d660ffed13b",
@@ -34,24 +34,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-21T00:15+09:00"
-    },
-    {
-      "id": "df67dc9770788e38",
-      "company": "크래프톤",
-      "title": "2027 AI FELLOWSHIP PROGRAM | KRAFTON AI",
-      "kind": "신입 · 인턴",
-      "place": "원문 확인",
-      "deadline": "2026-12-27T23:59:00+09:00",
-      "deadlineLabel": "12.27 23:59",
-      "track": "AI / ML",
-      "note": "공식 채용 원문에서 AI / ML 연관성이 확인된 공고입니다.",
-      "check": "신입·인턴 지원 조건을 확인했습니다. 상세 자격과 근무지는 원문에서 다시 확인하세요.",
-      "url": "https://aifellowship.krafton.com",
-      "source": "크래프톤 공식 채용",
-      "initial": "크래",
-      "color": "orange",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "359424749721eb69",
@@ -85,7 +68,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "c4315448b055701f",
@@ -119,7 +102,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "9224b950e947991f",
@@ -136,7 +119,7 @@
       "source": "NAVER 공식 채용",
       "initial": "NA",
       "color": "orange",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "60cfc9c81c60b77a",
@@ -153,7 +136,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "fc93c1591da1b5a2",
@@ -187,7 +170,7 @@
       "source": "카카오페이 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "ac239e4bbec74485",
@@ -204,7 +187,7 @@
       "source": "카카오페이 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "c720d7351093eca9",
@@ -221,7 +204,7 @@
       "source": "카카오페이 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "15af525206778277",
@@ -238,7 +221,7 @@
       "source": "카카오페이 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "9e18838c21fe1de5",
@@ -255,7 +238,7 @@
       "source": "카카오페이 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "e3d871299e9e192c",
@@ -702,7 +685,7 @@
       "source": "크래프톤 공식 채용",
       "initial": "크래",
       "color": "orange",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "b9fff7b28f30ab6b",
@@ -821,7 +804,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-20T14:06+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "06e1e2431719059c",
@@ -838,7 +821,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-20T14:06+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "064fd84ec87d922a",
@@ -872,7 +855,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-20T14:06+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "8d79c0a2ed763082",
@@ -957,7 +940,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "918cd09b1d9cc638",
@@ -1076,7 +1059,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "b56c74d5c538c509",
@@ -1144,7 +1127,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "d71eca550e2b911f",
@@ -1161,7 +1144,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "a8e712b6add82ff3",
@@ -1280,7 +1263,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "27ea38cb258e5e38",
@@ -1297,7 +1280,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "3c9f1833e8db6d8d",
@@ -1348,7 +1331,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-20T14:06+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "74fee3ecf8c94942",
@@ -1382,7 +1365,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "a0e2b8b379eaeac7",
@@ -1518,7 +1501,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-20T14:06+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "c58ba4c654d70094",
@@ -1552,7 +1535,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-20T14:06+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "41ff6b0ed8713f54",
@@ -1586,7 +1569,7 @@
       "source": "카카오 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "41a47a2ba1450302",
@@ -1603,7 +1586,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "3d9d9b0d2b20002d",
@@ -1620,7 +1603,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-20T14:06+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "67a51e8caaa5ce28",
@@ -1705,7 +1688,7 @@
       "source": "카카오 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "e05519724dd5c7eb",
@@ -1739,7 +1722,7 @@
       "source": "토스 공식 채용",
       "initial": "토스",
       "color": "green",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "602b2acd3ccb4312",
@@ -1773,7 +1756,7 @@
       "source": "토스 공식 채용",
       "initial": "토스",
       "color": "green",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "9cff77f9ab4c3e76",
@@ -1807,7 +1790,7 @@
       "source": "크래프톤 공식 채용",
       "initial": "크래",
       "color": "orange",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "3e4f62f59e0fecec",
@@ -1824,7 +1807,7 @@
       "source": "크래프톤 공식 채용",
       "initial": "크래",
       "color": "orange",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "f534011c1014f6e6",
@@ -1841,7 +1824,7 @@
       "source": "크래프톤 공식 채용",
       "initial": "크래",
       "color": "orange",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "85e3dd33eac3003e",
@@ -1892,7 +1875,7 @@
       "source": "우리은행 공식 채용",
       "initial": "우리",
       "color": "blue",
-      "verifiedAt": "2026-12-20T14:06+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "a660f9df2f14662f",
@@ -1926,7 +1909,7 @@
       "source": "카카오 공식 채용",
       "initial": "카카",
       "color": "green",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "818ef5cdc4ebe46a",
@@ -1960,7 +1943,7 @@
       "source": "토스 공식 채용",
       "initial": "토스",
       "color": "green",
-      "verifiedAt": "2026-12-21T00:15+09:00"
+      "verifiedAt": "2026-12-21T14:44+09:00"
     },
     {
       "id": "c75a6527e7715bbd",
