@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-21T14:44:18+09:00",
+  "lastRunAt": "2026-12-22T04:01:04+09:00",
   "companies": {
     "삼성전자": {
       "discovered": 17,
@@ -37,15 +37,13 @@
       }
     },
     "삼성SDI": {
-      "discovered": 18,
+      "discovered": 17,
       "verified": 0,
       "sources": {
-        "official_api": 1,
         "official_page": 17
       },
       "errors": [],
       "rejected": {
-        "not_data_track": 1,
         "not_job_posting": 1
       }
     },
@@ -309,35 +307,45 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:ConnectTimeout"
+      ],
       "rejected": {}
     },
     "한화시스템": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:ConnectTimeout"
+      ],
       "rejected": {}
     },
     "한화에어로스페이스": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:ConnectTimeout"
+      ],
       "rejected": {}
     },
     "한화손해보험": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:ConnectTimeout"
+      ],
       "rejected": {}
     },
     "한화비전": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:ConnectTimeout"
+      ],
       "rejected": {}
     },
     "롯데이노베이트": {
@@ -410,38 +418,37 @@
       "rejected": {}
     },
     "NAVER": {
-      "discovered": 28,
+      "discovered": 30,
       "verified": 2,
       "sources": {
-        "official_api": 20,
+        "official_api": 22,
         "official_page": 8
       },
       "errors": [],
       "rejected": {
-        "not_data_track": 17,
+        "not_data_track": 19,
         "eligibility_unconfirmed": 1,
         "not_job_posting": 2
       }
     },
     "NAVER Cloud": {
-      "discovered": 14,
+      "discovered": 13,
       "verified": 0,
       "sources": {
-        "official_api": 6,
+        "official_api": 5,
         "official_page": 8
       },
       "errors": [],
       "rejected": {
         "career_only": 5,
-        "eligibility_unconfirmed": 1,
         "not_job_posting": 2
       }
     },
     "카카오": {
-      "discovered": 29,
-      "verified": 3,
+      "discovered": 30,
+      "verified": 4,
       "sources": {
-        "official_api": 29
+        "official_api": 30
       },
       "errors": [],
       "rejected": {
@@ -460,16 +467,16 @@
       "rejected": {}
     },
     "카카오페이": {
-      "discovered": 46,
+      "discovered": 45,
       "verified": 5,
       "sources": {
-        "official_page": 46
+        "official_page": 45
       },
       "errors": [],
       "rejected": {
         "career_only": 10,
         "excluded_role": 1,
-        "senior_career_required": 11
+        "senior_career_required": 10
       }
     },
     "LINE Plus": {
@@ -482,15 +489,14 @@
       "rejected": {}
     },
     "쿠팡": {
-      "discovered": 33,
+      "discovered": 24,
       "verified": 0,
       "sources": {
-        "official_page": 33
+        "official_page": 24
       },
       "errors": [],
       "rejected": {
-        "eligibility_unconfirmed": 12,
-        "career_only": 3
+        "eligibility_unconfirmed": 6
       }
     },
     "우아한형제들": {
@@ -501,24 +507,23 @@
       "rejected": {}
     },
     "당근": {
-      "discovered": 32,
+      "discovered": 31,
       "verified": 0,
       "sources": {
-        "official_page": 31,
-        "bing": 1
+        "official_page": 31
       },
       "errors": [],
       "rejected": {}
     },
     "토스": {
-      "discovered": 133,
+      "discovered": 134,
       "verified": 3,
       "sources": {
-        "official_page": 133
+        "official_page": 134
       },
       "errors": [],
       "rejected": {
-        "eligibility_unconfirmed": 62,
+        "eligibility_unconfirmed": 63,
         "not_job_posting": 1,
         "expired": 13,
         "career_only": 7
@@ -628,7 +633,9 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:HTTPError"
+      ],
       "rejected": {}
     },
     "하나은행": {
@@ -639,16 +646,17 @@
       "rejected": {}
     },
     "우리은행": {
-      "discovered": 468,
-      "verified": 1,
+      "discovered": 481,
+      "verified": 0,
       "sources": {
-        "official_page": 468
+        "official_page": 475,
+        "bing": 6
       },
       "errors": [],
       "rejected": {
         "not_job_posting": 4,
-        "eligibility_unconfirmed": 12,
-        "advanced_degree_required": 1
+        "eligibility_unconfirmed": 4,
+        "career_only": 2
       }
     },
     "NH농협은행": {
@@ -734,9 +742,7 @@
       "sources": {
         "bing": 3
       },
-      "errors": [
-        "official_page:ConnectionError"
-      ],
+      "errors": [],
       "rejected": {
         "eligibility_unconfirmed": 1
       }
@@ -752,7 +758,9 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:ConnectionError"
+      ],
       "rejected": {}
     },
     "두산디지털이노베이션": {
@@ -793,7 +801,9 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:ConnectTimeout"
+      ],
       "rejected": {}
     },
     "한국장학재단": {
@@ -836,9 +846,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "NH농협손해보험": {
@@ -852,14 +860,18 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:ConnectTimeout"
+      ],
       "rejected": {}
     },
     "한화자산운용": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:ConnectTimeout"
+      ],
       "rejected": {}
     },
     "한국투자공사": {
@@ -967,9 +979,9 @@
     }
   },
   "summary": {
-    "published": 116,
-    "automatic": 115,
+    "published": 117,
+    "automatic": 116,
     "curated": 1,
-    "review": 490
+    "review": 491
   }
 }
