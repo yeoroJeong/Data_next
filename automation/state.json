@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-24T15:10:43+09:00",
+  "lastRunAt": "2026-12-25T01:32:14+09:00",
   "companies": {
     "삼성전자": {
       "discovered": 17,
@@ -46,15 +46,15 @@
       }
     },
     "삼성전기": {
-      "discovered": 19,
+      "discovered": 18,
       "verified": 0,
       "sources": {
-        "official_api": 2,
+        "official_api": 1,
         "official_page": 17
       },
       "errors": [],
       "rejected": {
-        "not_data_track": 2,
+        "not_data_track": 1,
         "not_job_posting": 1
       }
     },
@@ -243,15 +243,15 @@
       }
     },
     "현대오토에버": {
-      "discovered": 65,
+      "discovered": 66,
       "verified": 0,
       "sources": {
-        "official_page": 62,
+        "official_page": 63,
         "sitemap": 3
       },
       "errors": [],
       "rejected": {
-        "not_job_posting": 51,
+        "not_job_posting": 52,
         "career_only": 1,
         "senior_career_required": 1
       }
@@ -404,29 +404,29 @@
       "rejected": {}
     },
     "NAVER": {
-      "discovered": 32,
+      "discovered": 34,
       "verified": 1,
       "sources": {
-        "official_api": 24,
+        "official_api": 26,
         "official_page": 8
       },
       "errors": [],
       "rejected": {
-        "not_data_track": 22,
+        "not_data_track": 24,
         "eligibility_unconfirmed": 1,
         "not_job_posting": 2
       }
     },
     "NAVER Cloud": {
-      "discovered": 13,
+      "discovered": 16,
       "verified": 0,
       "sources": {
-        "official_api": 5,
+        "official_api": 8,
         "official_page": 8
       },
       "errors": [],
       "rejected": {
-        "career_only": 4,
+        "career_only": 7,
         "eligibility_unconfirmed": 1,
         "not_job_posting": 2
       }
@@ -476,14 +476,14 @@
       "rejected": {}
     },
     "쿠팡": {
-      "discovered": 18,
+      "discovered": 15,
       "verified": 0,
       "sources": {
-        "official_page": 18
+        "official_page": 15
       },
       "errors": [],
       "rejected": {
-        "eligibility_unconfirmed": 6
+        "eligibility_unconfirmed": 3
       }
     },
     "우아한형제들": {
@@ -503,16 +503,16 @@
       "rejected": {}
     },
     "토스": {
-      "discovered": 131,
+      "discovered": 130,
       "verified": 2,
       "sources": {
-        "official_page": 131
+        "official_page": 130
       },
       "errors": [],
       "rejected": {
-        "eligibility_unconfirmed": 61,
+        "eligibility_unconfirmed": 60,
         "not_job_posting": 1,
-        "expired": 13,
+        "expired": 12,
         "career_only": 7
       }
     },
@@ -535,17 +535,13 @@
       "rejected": {}
     },
     "쏘카": {
-      "discovered": 6,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "bing": 6
-      },
+      "sources": {},
       "errors": [
         "official_page:HTTPError"
       ],
-      "rejected": {
-        "not_job_posting": 1
-      }
+      "rejected": {}
     },
     "컬리": {
       "discovered": 0,
@@ -630,26 +626,25 @@
       "rejected": {}
     },
     "하나은행": {
-      "discovered": 2,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "bing": 2
-      },
+      "sources": {},
       "errors": [],
       "rejected": {}
     },
     "우리은행": {
-      "discovered": 494,
+      "discovered": 490,
       "verified": 1,
       "sources": {
-        "official_page": 494
+        "official_page": 490
       },
       "errors": [],
       "rejected": {
         "not_job_posting": 4,
-        "eligibility_unconfirmed": 7,
-        "excluded_role": 1,
-        "career_only": 1
+        "eligibility_unconfirmed": 9,
+        "excluded_role": 2,
+        "career_only": 1,
+        "advanced_degree_required": 1
       }
     },
     "NH농협은행": {
@@ -665,7 +660,9 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:ConnectTimeout"
+      ],
       "rejected": {}
     },
     "한국투자증권": {
@@ -722,7 +719,9 @@
       "sources": {
         "sitemap": 12
       },
-      "errors": [],
+      "errors": [
+        "official_page:HTTPError"
+      ],
       "rejected": {
         "eligibility_unconfirmed": 1,
         "not_job_posting": 10,
@@ -733,18 +732,14 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectionError"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "포스코": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectionError"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "HD현대": {
@@ -812,7 +807,9 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:ConnectTimeout"
+      ],
       "rejected": {}
     },
     "한국전력공사": {
@@ -820,7 +817,7 @@
       "verified": 0,
       "sources": {},
       "errors": [
-        "official_page:ConnectTimeout"
+        "official_page:ConnectionError"
       ],
       "rejected": {}
     },
@@ -968,6 +965,6 @@
     "published": 117,
     "automatic": 116,
     "curated": 1,
-    "review": 480
+    "review": 483
   }
 }
