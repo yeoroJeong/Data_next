@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-26T14:57:40+09:00",
+  "lastRunAt": "2026-12-27T00:42:55+09:00",
   "companies": {
     "삼성전자": {
       "discovered": 17,
@@ -307,45 +307,35 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한화시스템": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한화에어로스페이스": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한화손해보험": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한화비전": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "롯데이노베이트": {
@@ -442,21 +432,24 @@
       }
     },
     "카카오": {
-      "discovered": 0,
-      "verified": 0,
-      "sources": {},
-      "errors": [
-        "official_api:ConnectTimeout",
-        "official_page:ConnectTimeout"
-      ],
-      "rejected": {}
+      "discovered": 31,
+      "verified": 4,
+      "sources": {
+        "official_api": 31
+      },
+      "errors": [],
+      "rejected": {
+        "career_only": 6,
+        "advanced_degree_required": 4,
+        "not_data_track": 17
+      }
     },
     "카카오모빌리티": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
       "errors": [
-        "official_page:ConnectTimeout"
+        "official_page:HTTPError"
       ],
       "rejected": {}
     },
@@ -542,17 +535,13 @@
       "rejected": {}
     },
     "쏘카": {
-      "discovered": 7,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "bing": 7
-      },
+      "sources": {},
       "errors": [
         "official_page:HTTPError"
       ],
-      "rejected": {
-        "not_job_posting": 1
-      }
+      "rejected": {}
     },
     "컬리": {
       "discovered": 0,
@@ -591,10 +580,11 @@
       "rejected": {}
     },
     "크래프톤": {
-      "discovered": 75,
-      "verified": 4,
+      "discovered": 80,
+      "verified": 5,
       "sources": {
-        "official_page": 75
+        "official_page": 75,
+        "bing": 5
       },
       "errors": [],
       "rejected": {
@@ -603,12 +593,12 @@
       }
     },
     "엔씨소프트": {
-      "discovered": 0,
+      "discovered": 5,
       "verified": 0,
-      "sources": {},
-      "errors": [
-        "official_page:ReadTimeout"
-      ],
+      "sources": {
+        "official_page": 5
+      },
+      "errors": [],
       "rejected": {}
     },
     "스마일게이트": {
@@ -624,9 +614,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "신한은행": {
@@ -646,21 +634,25 @@
       "rejected": {}
     },
     "우리은행": {
-      "discovered": 0,
+      "discovered": 492,
       "verified": 0,
-      "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
-      "rejected": {}
+      "sources": {
+        "official_page": 492
+      },
+      "errors": [],
+      "rejected": {
+        "not_job_posting": 4,
+        "eligibility_unconfirmed": 6,
+        "excluded_role": 3
+      }
     },
     "NH농협은행": {
-      "discovered": 0,
+      "discovered": 7,
       "verified": 0,
-      "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "sources": {
+        "official_page": 7
+      },
+      "errors": [],
       "rejected": {}
     },
     "미래에셋증권": {
@@ -677,7 +669,7 @@
       "verified": 0,
       "sources": {},
       "errors": [
-        "official_page:ConnectTimeout"
+        "official_page:HTTPError"
       ],
       "rejected": {}
     },
@@ -753,9 +745,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:HTTPError"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "두산디지털이노베이션": {
@@ -772,7 +762,9 @@
         "official_page": 15
       },
       "errors": [],
-      "rejected": {}
+      "rejected": {
+        "eligibility_unconfirmed": 1
+      }
     },
     "BGF리테일": {
       "discovered": 0,
@@ -841,36 +833,28 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "NH농협손해보험": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectionError"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한화투자증권": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한화자산운용": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한국투자공사": {
@@ -977,9 +961,9 @@
     }
   },
   "summary": {
-    "published": 118,
-    "automatic": 117,
+    "published": 119,
+    "automatic": 118,
     "curated": 1,
-    "review": 461
+    "review": 480
   }
 }
