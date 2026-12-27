@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-27T00:42:55+09:00",
+  "lastRunAt": "2026-12-27T14:50:02+09:00",
   "companies": {
     "삼성전자": {
       "discovered": 17,
@@ -580,11 +580,10 @@
       "rejected": {}
     },
     "크래프톤": {
-      "discovered": 80,
-      "verified": 5,
+      "discovered": 75,
+      "verified": 4,
       "sources": {
-        "official_page": 75,
-        "bing": 5
+        "official_page": 75
       },
       "errors": [],
       "rejected": {
@@ -634,16 +633,17 @@
       "rejected": {}
     },
     "우리은행": {
-      "discovered": 492,
-      "verified": 0,
+      "discovered": 487,
+      "verified": 2,
       "sources": {
-        "official_page": 492
+        "official_page": 487
       },
       "errors": [],
       "rejected": {
         "not_job_posting": 4,
-        "eligibility_unconfirmed": 6,
-        "excluded_role": 3
+        "eligibility_unconfirmed": 9,
+        "excluded_role": 3,
+        "career_only": 2
       }
     },
     "NH농협은행": {
@@ -786,9 +786,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한국장학재단": {
@@ -806,9 +804,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한국전력공사": {
@@ -951,19 +947,19 @@
       }
     },
     "하나카드": {
-      "discovered": 0,
+      "discovered": 1,
       "verified": 0,
-      "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "sources": {
+        "official_page": 1
+      },
+      "errors": [],
       "rejected": {}
     }
   },
   "summary": {
-    "published": 119,
-    "automatic": 118,
+    "published": 118,
+    "automatic": 117,
     "curated": 1,
-    "review": 480
+    "review": 474
   }
 }
