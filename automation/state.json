@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-30T15:34:42+09:00",
+  "lastRunAt": "2026-12-31T04:49:08+09:00",
   "companies": {
     "삼성전자": {
       "discovered": 18,
@@ -419,35 +419,38 @@
       }
     },
     "NAVER Cloud": {
-      "discovered": 16,
+      "discovered": 15,
       "verified": 0,
       "sources": {
-        "official_api": 8,
+        "official_api": 7,
         "official_page": 8
       },
       "errors": [],
       "rejected": {
-        "career_only": 7,
+        "career_only": 6,
         "eligibility_unconfirmed": 1,
         "not_job_posting": 2
       }
     },
     "카카오": {
-      "discovered": 0,
-      "verified": 0,
-      "sources": {},
-      "errors": [
-        "official_api:ConnectTimeout",
-        "official_page:ConnectTimeout"
-      ],
-      "rejected": {}
+      "discovered": 30,
+      "verified": 4,
+      "sources": {
+        "official_api": 30
+      },
+      "errors": [],
+      "rejected": {
+        "career_only": 6,
+        "advanced_degree_required": 4,
+        "not_data_track": 16
+      }
     },
     "카카오모빌리티": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
       "errors": [
-        "official_page:ConnectTimeout"
+        "official_page:HTTPError"
       ],
       "rejected": {}
     },
@@ -569,20 +572,21 @@
       "rejected": {}
     },
     "넷마블": {
-      "discovered": 0,
+      "discovered": 1,
       "verified": 0,
-      "sources": {},
+      "sources": {
+        "bing": 1
+      },
       "errors": [
         "official_page:HTTPError"
       ],
       "rejected": {}
     },
     "크래프톤": {
-      "discovered": 77,
+      "discovered": 72,
       "verified": 1,
       "sources": {
-        "official_page": 72,
-        "bing": 5
+        "official_page": 72
       },
       "errors": [],
       "rejected": {
@@ -624,26 +628,23 @@
       "rejected": {}
     },
     "하나은행": {
-      "discovered": 1,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "bing": 1
-      },
+      "sources": {},
       "errors": [],
       "rejected": {}
     },
     "우리은행": {
-      "discovered": 219,
+      "discovered": 208,
       "verified": 1,
       "sources": {
-        "official_page": 214,
-        "bing": 5
+        "official_page": 208
       },
       "errors": [],
       "rejected": {
         "not_job_posting": 5,
-        "eligibility_unconfirmed": 5,
-        "career_only": 3
+        "eligibility_unconfirmed": 6,
+        "career_only": 2
       }
     },
     "NH농협은행": {
@@ -669,7 +670,7 @@
       "verified": 0,
       "sources": {},
       "errors": [
-        "official_page:ConnectTimeout"
+        "official_page:HTTPError"
       ],
       "rejected": {}
     },
@@ -731,9 +732,7 @@
       "sources": {
         "bing": 3
       },
-      "errors": [
-        "official_page:ConnectionError"
-      ],
+      "errors": [],
       "rejected": {
         "not_job_posting": 1
       }
@@ -766,7 +765,9 @@
         "official_page": 15
       },
       "errors": [],
-      "rejected": {}
+      "rejected": {
+        "eligibility_unconfirmed": 1
+      }
     },
     "BGF리테일": {
       "discovered": 0,
@@ -831,16 +832,16 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [],
+      "errors": [
+        "official_page:ConnectTimeout"
+      ],
       "rejected": {}
     },
     "NH농협손해보험": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectionError"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "한화투자증권": {
@@ -961,9 +962,9 @@
     }
   },
   "summary": {
-    "published": 123,
-    "automatic": 122,
+    "published": 122,
+    "automatic": 121,
     "curated": 1,
-    "review": 391
+    "review": 421
   }
 }
