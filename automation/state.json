@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2027-01-01T02:14:43+09:00",
+  "lastRunAt": "2027-01-01T15:59:00+09:00",
   "companies": {
     "삼성전자": {
       "discovered": 18,
@@ -429,21 +429,24 @@
       }
     },
     "카카오": {
-      "discovered": 0,
-      "verified": 0,
-      "sources": {},
-      "errors": [
-        "official_api:ConnectTimeout",
-        "official_page:ConnectTimeout"
-      ],
-      "rejected": {}
+      "discovered": 30,
+      "verified": 4,
+      "sources": {
+        "official_api": 30
+      },
+      "errors": [],
+      "rejected": {
+        "career_only": 6,
+        "advanced_degree_required": 4,
+        "not_data_track": 16
+      }
     },
     "카카오모빌리티": {
       "discovered": 0,
       "verified": 0,
       "sources": {},
       "errors": [
-        "official_page:ConnectTimeout"
+        "official_page:HTTPError"
       ],
       "rejected": {}
     },
@@ -470,15 +473,15 @@
       "rejected": {}
     },
     "쿠팡": {
-      "discovered": 30,
+      "discovered": 33,
       "verified": 0,
       "sources": {
-        "official_page": 30
+        "official_page": 33
       },
       "errors": [],
       "rejected": {
-        "career_only": 12,
-        "eligibility_unconfirmed": 6
+        "eligibility_unconfirmed": 9,
+        "career_only": 12
       }
     },
     "우아한형제들": {
@@ -489,10 +492,11 @@
       "rejected": {}
     },
     "당근": {
-      "discovered": 27,
+      "discovered": 28,
       "verified": 0,
       "sources": {
-        "official_page": 27
+        "official_page": 27,
+        "bing": 1
       },
       "errors": [],
       "rejected": {}
@@ -566,11 +570,9 @@
       "rejected": {}
     },
     "넷마블": {
-      "discovered": 1,
+      "discovered": 0,
       "verified": 0,
-      "sources": {
-        "bing": 1
-      },
+      "sources": {},
       "errors": [
         "official_page:HTTPError"
       ],
@@ -629,13 +631,17 @@
       "rejected": {}
     },
     "우리은행": {
-      "discovered": 0,
-      "verified": 0,
-      "sources": {},
-      "errors": [
-        "official_page:ReadTimeout"
-      ],
-      "rejected": {}
+      "discovered": 199,
+      "verified": 2,
+      "sources": {
+        "official_page": 199
+      },
+      "errors": [],
+      "rejected": {
+        "not_job_posting": 4,
+        "eligibility_unconfirmed": 8,
+        "career_only": 2
+      }
     },
     "NH농협은행": {
       "discovered": 7,
@@ -717,13 +723,15 @@
       }
     },
     "POSCO DX": {
-      "discovered": 2,
+      "discovered": 3,
       "verified": 0,
       "sources": {
-        "bing": 2
+        "bing": 3
       },
       "errors": [],
-      "rejected": {}
+      "rejected": {
+        "eligibility_unconfirmed": 1
+      }
     },
     "포스코": {
       "discovered": 0,
@@ -820,9 +828,7 @@
       "discovered": 0,
       "verified": 0,
       "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "errors": [],
       "rejected": {}
     },
     "NH농협손해보험": {
@@ -940,19 +946,19 @@
       }
     },
     "하나카드": {
-      "discovered": 0,
+      "discovered": 1,
       "verified": 0,
-      "sources": {},
-      "errors": [
-        "official_page:ConnectTimeout"
-      ],
+      "sources": {
+        "official_page": 1
+      },
+      "errors": [],
       "rejected": {}
     }
   },
   "summary": {
-    "published": 122,
-    "automatic": 121,
+    "published": 123,
+    "automatic": 122,
     "curated": 1,
-    "review": 408
+    "review": 425
   }
 }
